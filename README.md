@@ -241,6 +241,18 @@ Options:
 
 ---
 
+## Google Sheets / Apps Script Edition (`for_google_apps_script/`)
+
+Play **8×8 Othello** directly inside **Google Sheets** with zero servers using Google Apps Script (V8), storing your API key securely in `PropertiesService` (`GEMINI_API_KEY`).
+
+![Live AI vs AI Demo on Google Sheets](images/gas_demo_othello.gif)
+
+- **8 Model Options (Decisions, Reasoning & Hybrid Router)**: Independent **Black** (`M4`/`O4`) and **White** (`M5`/`O5`) player dropdowns (`Human` + 8 AI models: `gemini-decision-2`, `gemini-decision-1`, `gemini-4-hydrogen`, `gemini-4-helium` (unverified placeholder pricing), `gemini-4-neon` via `GenPlayer.gs` with `gemini-3.8-flash` intentionally excluded, and `hybrid:d2->hydrogen`, `hybrid:d2->helium`, `hybrid:d2->neon`), with bidirectional `M4`/`M5` ↔ `M3` mode sync (`Human vs Human` included).
+- **Zero-Server Trigger Architecture**: Uses an installable `onEdit` trigger (`onSheetEdit`), `LockService.getScriptLock()` concurrency protection, `SpreadsheetApp.flush()` for instant move feedback, a manual **`Continue AI` checkbox (`O6`)** with amber highlight to safely resume paused `AI vs AI (Demo)` runs, and `SPARKLINE` horizontal bars for the Top 5 candidate probabilities (`N22:P26`).
+- **Setup & Usage Guide**: See [`for_google_apps_script/README.md`](for_google_apps_script/README.md) for manual editor copy-paste and `clasp` deployment instructions (verified with `37/37` Node mock tests in `for_google_apps_script/tests/verify_gas.js`).
+
+---
+
 ## Version History
 
 - **`v1.0.0` (2026-12-21)** — Initial public release.

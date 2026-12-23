@@ -44,6 +44,3 @@ Thumbs.db
 .vscode/
 .idea/
 
-# In-progress Google Apps Script edition
-for_google_apps_script/
-images/gas_demo_othello.gif
