@@ -1,0 +1,15 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": null,
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Clean modern editorial technical architecture infographic on a crisp off-white background. Flat vector-inspired diagram design, generous whitespace, rounded subtle bordered cards, crisp sans-serif typography, muted slate blue, soft teal, warm amber, and charcoal accents. High legibility, zero clutter, zero overlapping text, no hex color codes printed anywhere on the image, no watermarks, no decorative gibberish.",
+  "items": [
+    {
+      "id": "smoke_architecture_en",
+      "filename": "smoke_architecture_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean horizontal 3-stage architecture diagram titled 'Gemini Decisions API Board Game Benchmark'. Subtitle: 'Phase 1 Smoke Test Architecture Overview'. Stage 1 on the left inside a soft bordered card labeled '1. Game Engines': show two small clean board icons side by side, labeled 'Othello (8x8)' and 'Chess (8x8)', with a short bullet 'Deterministic Legal Moves'. Draw a crisp right arrow labeled 'Board State + Legal Moves' to Stage 2 in the center. Stage 2 inside a highlighted soft-blue card labeled '2. Decision Harness': include a clean stylized four-pointed sparkle emblem, label 'Gemini API', and two concise lines: 'Paired Black/White Swap' and 'Illegal-Move Retry Guard'. Draw a crisp right arrow labeled 'Move Logs & Latency' to Stage 3 on the right. Stage 3 inside a soft-teal card labeled '3. Evaluation Outputs': list three short items with tiny minimal icons: 'Latency (Median, P95)', 'Normalized Cost / Game', and 'Replays & Infographics'. Include a quiet bottom footnote strip in small gray text: 'Note: Illustrative architecture diagram — no benchmark results shown yet.'"
+    }
+  ]
+}

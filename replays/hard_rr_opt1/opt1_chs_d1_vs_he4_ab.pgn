@@ -1,0 +1,14 @@
+[Event "Gemini Decisions API Benchmark"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "gemini-decision-1(hard)"]
+[Black "gemini-4-helium(hard)"]
+[Result "0-1"]
+[Termination "checkmate"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Bg5 Be7 5. cxd5 exd5 6. Nbd2 O-O 7. Qc2 g6 8.
+e3 Bf5 9. Bd3 Bxd3 10. Qxd3 c6 11. O-O Nbd7 12. Qc2 Re8 13. Rae1 Ne4 14. Nxe4
+dxe4 15. Ne5 Bxg5 16. Nc4 Nb6 17. Nd2 f5 18. d5 cxd5 19. Qb3 Rc8 20. a4 Nc4 21.
+Rb1 Nxd2 22. Qxb7 Nxb1 23. Rxb1 Re7 24. Qa6 Rc2 25. b3 Qb6 26. Qc8+ Rxc8 27. b4
+Bxe3 28. a5 Bxf2+ 29. Kh1 Qe3 30. Rd1 Rc1 31. Rg1 Rxg1# 0-1

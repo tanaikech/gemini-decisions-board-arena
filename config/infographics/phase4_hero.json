@@ -1,0 +1,21 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": "gemini-nano-banana-3",
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Magazine-cover quality editorial tech illustration on a crisp warm off-white background. Modern flat vector-inspired art with subtle rounded shadows, generous whitespace, crisp sans-serif typography, slate blue, vibrant teal-blue, warm amber, and charcoal accents. Instant at-a-glance clarity, zero clutter, zero overlapping text, no hex color codes printed anywhere on the image, no watermarks, no gibberish.",
+  "items": [
+    {
+      "id": "fig1_hero_en",
+      "filename": "fig1_hero_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean, bold editorial hero banner titled 'Gemini Decisions API in Othello & Chess'. Subtitle: 'Low-Latency, Low-Cost Game AI — How Strong Is It vs. Standard Models?'. IMPORTANT: Do NOT put any 'VS' badge or divider line between the two game cards — these are TWO PARALLEL BENCHMARK ARENAS, NOT 'Othello vs Chess'. Arrange TWO equal side-by-side white rounded cards with soft shadows and generous open space between them. STRICT GAME-BOARD SEPARATION: the Othello board contains ONLY flat circular black and white Othello discs (zero chess pieces); the Chess board contains ONLY standard chess pieces (zero Othello discs). LEFT CARD header (soft teal top bar) titled 'Othello (8×8)': show a crisp classic green 8x8 Othello board containing ONLY flat glossy black and white round Othello discs. Below the board inside the SAME card, show a neat horizontal mini-duel pill bar: '[blue sparkle badge: Decisions API]  vs  [warm amber badge: Standard Gen Model]'. RIGHT CARD header (soft indigo-blue top bar) titled 'Chess (8×8)': show a crisp cream-and-slate 8x8 Chess board containing ONLY standard chess pieces (kings, queens, rooks, knights, pawns). Below the board inside the SAME card, show the IDENTICAL mini-duel pill bar: '[blue sparkle badge: Decisions API]  vs  [warm amber badge: Standard Gen Model]'. Across the bottom, place 3 clean equal rounded goal pills with minimalist icons: Pill 1 (stopwatch icon): 'Low Latency' / '~0.2–0.5 s/move'. Pill 2 (coin icon): 'Low Cost' / '0 output tokens'. Pill 3 (sparkle/compass icon): 'Strength & Use Cases' / '60 paired matches'."
+    },
+    {
+      "id": "fig1_hero_ja",
+      "filename": "fig1_hero_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean, bold editorial hero banner in Japanese titled 'Gemini Decisions API でオセロとチェスに挑戦'. Subtitle: '低レイテンシ・低コストなゲーム AI の実力を通常生成モデルと対戦検証'. IMPORTANT: Do NOT put any 'VS' badge or divider line between the two game cards — these are TWO PARALLEL BENCHMARK ARENAS, NOT 'Othello vs Chess'. Arrange TWO equal side-by-side white rounded cards with soft shadows and generous open space between them. STRICT GAME-BOARD SEPARATION: the Othello board contains ONLY flat circular black and white Othello discs (zero chess pieces); the Chess board contains ONLY standard chess pieces (zero Othello discs). LEFT CARD header (soft teal top bar) titled 'オセロ（8×8）': show a crisp classic green 8x8 Othello board containing ONLY flat glossy black and white round Othello discs. Below the board inside the SAME card, show a neat horizontal mini-duel pill bar: '[blue sparkle badge: Decisions API]  対  [warm amber badge: 通常生成モデル]'. RIGHT CARD header (soft indigo-blue top bar) titled 'チェス（8×8）': show a crisp cream-and-slate 8x8 Chess board containing ONLY standard chess pieces (kings, queens, rooks, knights, pawns). Below the board inside the SAME card, show the IDENTICAL mini-duel pill bar: '[blue sparkle badge: Decisions API]  対  [warm amber badge: 通常生成モデル]'. Across the bottom, place 3 clean equal rounded goal pills with minimalist icons: Pill 1 (stopwatch icon): '低レイテンシ' / '約0.2〜0.5秒/手'. Pill 2 (coin icon): '低コスト' / '出力トークン 0'. Pill 3 (sparkle/compass icon): '実力検証と用途拡張' / '先手後手入替 全60試合'."
+    }
+  ]
+}

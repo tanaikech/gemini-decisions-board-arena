@@ -1,0 +1,21 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": "gemini-nano-banana-3",
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Richly illustrated, beginner-friendly modern editorial technical workflow diagram on a crisp warm off-white background. Warm orange-amber companion style matching a 4-step blue Decisions API workflow diagram. Refined flat vector-inspired icons, rounded bordered cards with gentle shadows, generous whitespace, crisp sans-serif typography, warm orange, amber, rust-brown, soft green, slate, and charcoal accents. Zero clutter, zero overlapping text, exact numbers and labels as written, NO percent signs, NO hex color codes printed anywhere on the image, no watermarks, no gibberish.",
+  "items": [
+    {
+      "id": "fig3c_gen_workflow_en",
+      "filename": "fig3c_gen_workflow_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean, richly illustrated 4-step horizontal workflow infographic titled 'How Standard Gen Models Pick a Board Game Move'. Subtitle: 'Step-by-Step generateContent Pipeline With Thinking Budget & Retry Loop'. STRICT BOARD SEPARATION: tiny Othello icon has ONLY flat circular black/white discs (zero chess pieces); tiny Chess icon has ONLY chess pieces (zero Othello discs). STEP 1 (left card, slate/charcoal accent) labeled '1. Prompt & Legal Moves': show two tiny separate mini board icons (green Othello disc grid + cream/slate Chess piece grid) pointing to a pill 'Text prompt + legal list + difficulty'. Arrow right to STEP 2 (center-left card, warm orange accent) labeled '2. generateContent Call': show a minimalist Gemini sparkle + thinking-cloud icon above a small horizontal budget bar showing '[Thinking Tokens | JSON]' sharing the cap 'maxOutputTokens'. List 3 compact lines: 'Easy: temp 1.0 • 256 tok', 'Normal: temp 0.2 • 512 tok', 'Hard: temp 0.0 • 1,024 tok'. Tiny note: '(No thinkingConfig override)'. Arrow right to STEP 3 (center-right card, amber accent) labeled '3. Parse & Check Legality': magnifying-glass + JSON check icon branching cleanly into 2 crisp mini boxes: Top green pill 'Valid legal move → Step 4'. Bottom amber box 'Truncated / Parse error / Illegal?' with circular retry arrow 'Feedback + retry up to 3× (4 tries = up to 2,048 tok on Normal)'. Arrow right to STEP 4 (far-right card, teal/brown accent) labeled '4. Fallback & Update': bold checkmark icon + tiny warning badge: 'If 3 retries fail → Fallback' ('Easy: random • Normal/Hard: legal[0]') + 'Python updates board & logs retries, fallbacks, tokens'."
+    },
+    {
+      "id": "fig3c_gen_workflow_ja",
+      "filename": "fig3c_gen_workflow_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean, richly illustrated 4-step horizontal workflow infographic in Japanese (use strictly JAPANESE kanji — e.g. '遅延', NEVER simplified Chinese!) titled '通常生成モデルが1手を選ぶ仕組み'. Subtitle: '思考トークン共有と最大3回リトライを含む generateContent 処理フロー'. STRICT BOARD SEPARATION: tiny Othello icon has ONLY flat circular black/white discs (zero chess pieces); tiny Chess icon has ONLY chess pieces (zero Othello discs). STEP 1 (left card, slate/charcoal accent) labeled '1. 合法手とプロンプト生成': show two tiny separate mini board icons (green Othello disc grid + cream/slate Chess piece grid) pointing to a pill '盤面・合法手リスト・難易度指示'. Arrow right to STEP 2 (center-left card, warm orange accent) labeled '2. generateContent 呼出': show a minimalist Gemini sparkle + thinking-cloud icon above a small horizontal budget bar showing '[思考トークン | JSON]' sharing the cap 'maxOutputTokens'. List 3 compact lines: 'Easy: temp 1.0 • 256 tok', 'Normal: temp 0.2 • 512 tok', 'Hard: temp 0.0 • 1,024 tok'. Tiny note: '（thinkingConfig 未指定）'. Arrow right to STEP 3 (center-right card, amber accent) labeled '3. 解析と合法性チェック': magnifying-glass + JSON check icon branching cleanly into 2 crisp mini boxes: Top green pill '合法手 → ステップ4へ'. Bottom amber box '途中切断・解析失敗・非合法？' with circular retry arrow 'フィードバック付き再試行 最大3回（Normalは計4回で最大2,048 tok）'. Arrow right to STEP 4 (far-right card, teal/brown accent) labeled '4. フォールバックと記録': bold checkmark icon + tiny warning badge: '3回失敗時 → フォールバック' ('Easy: ランダム • Normal/Hard: legal[0]') + 'Python で盤面更新・再試行/FB/トークン記録'."
+    }
+  ]
+}

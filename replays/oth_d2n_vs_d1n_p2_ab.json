@@ -1,0 +1,7985 @@
+{
+  "schema_version": "1.0.0",
+  "match_id": "oth_d2n_vs_d1n_p2_ab",
+  "game_type": "othello",
+  "timestamp": "2026-12-19T03:37:13.969551+00:00",
+  "is_warmup": false,
+  "player1": {
+    "model_id": "gemini-decision-2",
+    "difficulty": "normal",
+    "provider": "decisions",
+    "color": "black"
+  },
+  "player2": {
+    "model_id": "gemini-decision-1",
+    "difficulty": "normal",
+    "provider": "decisions",
+    "color": "white"
+  },
+  "winner": "black",
+  "win_reason": "board_full",
+  "final_counts": {
+    "black": 37,
+    "white": 27,
+    "empty": 0
+  },
+  "total_moves": 60,
+  "duration_ms": 14777.61,
+  "initial_board": {
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "counts": {
+      "black": 2,
+      "white": 2,
+      "empty": 60
+    },
+    "turn": "black"
+  },
+  "final_board": {
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "counts": {
+      "black": 37,
+      "white": 27,
+      "empty": 0
+    },
+    "turn": "black"
+  },
+  "moves": [
+    {
+      "ply": 1,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "D3",
+      "legal_moves": [
+        "C4",
+        "D3",
+        "E6",
+        "F5"
+      ],
+      "probabilities": {
+        "C4": 0.159244,
+        "F5": 0.271679,
+        "D3": 0.3213,
+        "E6": 0.247777
+      },
+      "confidence": 0.3213,
+      "latency_ms": 334.49,
+      "input_tokens": 259,
+      "output_tokens": 0,
+      "total_tokens": 259,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 4,
+          "white": 1,
+          "empty": 59
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 2,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "E3",
+      "legal_moves": [
+        "C3",
+        "C5",
+        "E3"
+      ],
+      "probabilities": {
+        "C5": 0.279534,
+        "C3": 0.330299,
+        "E3": 0.390167
+      },
+      "confidence": 0.3902,
+      "latency_ms": 358.97,
+      "input_tokens": 263,
+      "output_tokens": 0,
+      "total_tokens": 263,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 3,
+          "white": 3,
+          "empty": 58
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 3,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "F4",
+      "legal_moves": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "probabilities": {
+        "F4": 0.346177,
+        "F2": 0.045498,
+        "F6": 0.049182,
+        "F3": 0.271735,
+        "F5": 0.287407
+      },
+      "confidence": 0.3462,
+      "latency_ms": 208.4,
+      "input_tokens": 274,
+      "output_tokens": 0,
+      "total_tokens": 274,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 5,
+          "white": 2,
+          "empty": 57
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 4,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "G3",
+      "legal_moves": [
+        "C3",
+        "C5",
+        "G3",
+        "G5"
+      ],
+      "probabilities": {
+        "G5": 0.233989,
+        "C3": 0.259437,
+        "C5": 0.245009,
+        "G3": 0.261565
+      },
+      "confidence": 0.2616,
+      "latency_ms": 289.13,
+      "input_tokens": 277,
+      "output_tokens": 0,
+      "total_tokens": 277,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 4,
+          "white": 4,
+          "empty": 56
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 5,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "F5",
+      "legal_moves": [
+        "E2",
+        "E6",
+        "F2",
+        "F3",
+        "F5",
+        "F6",
+        "G4"
+      ],
+      "probabilities": {
+        "F2": 0.024348,
+        "E6": 0.161133,
+        "F6": 0.101013,
+        "F3": 0.195203,
+        "F5": 0.261537,
+        "E2": 0.088734,
+        "G4": 0.168031
+      },
+      "confidence": 0.2615,
+      "latency_ms": 323.19,
+      "input_tokens": 304,
+      "output_tokens": 0,
+      "total_tokens": 304,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 6,
+          "white": 3,
+          "empty": 55
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 6,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "C5",
+      "legal_moves": [
+        "C3",
+        "C4",
+        "C5",
+        "D6",
+        "E6",
+        "F6"
+      ],
+      "probabilities": {
+        "C3": 0.13488,
+        "F6": 0.204449,
+        "D6": 0.169717,
+        "E6": 0.194317,
+        "C4": 0.090051,
+        "C5": 0.206586
+      },
+      "confidence": 0.2066,
+      "latency_ms": 184.82,
+      "input_tokens": 305,
+      "output_tokens": 0,
+      "total_tokens": 305,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 5,
+          "white": 5,
+          "empty": 54
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 7,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "C4",
+      "legal_moves": [
+        "B5",
+        "C3",
+        "C4",
+        "E2",
+        "F3",
+        "G4",
+        "H2"
+      ],
+      "probabilities": {
+        "H2": 0.055765,
+        "C3": 0.168634,
+        "B5": 0.087444,
+        "E2": 0.180969,
+        "G4": 0.109387,
+        "F3": 0.18551,
+        "C4": 0.212291
+      },
+      "confidence": 0.2123,
+      "latency_ms": 217.67,
+      "input_tokens": 304,
+      "output_tokens": 0,
+      "total_tokens": 304,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 7,
+          "white": 4,
+          "empty": 53
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 8,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "G5",
+      "legal_moves": [
+        "B4",
+        "C3",
+        "D6",
+        "E6",
+        "F6",
+        "G5"
+      ],
+      "probabilities": {
+        "E6": 0.166865,
+        "F6": 0.192416,
+        "B4": 0.142116,
+        "C3": 0.12116,
+        "D6": 0.156899,
+        "G5": 0.220544
+      },
+      "confidence": 0.2205,
+      "latency_ms": 275.49,
+      "input_tokens": 305,
+      "output_tokens": 0,
+      "total_tokens": 305,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 4,
+          "white": 8,
+          "empty": 52
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 9,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "F3",
+      "legal_moves": [
+        "B6",
+        "C6",
+        "D6",
+        "E2",
+        "E6",
+        "F2",
+        "F3",
+        "F6",
+        "G4",
+        "G6"
+      ],
+      "probabilities": {
+        "E2": 0.076236,
+        "E6": 0.139991,
+        "G4": 0.137318,
+        "G6": 0.019008,
+        "F3": 0.192959,
+        "C6": 0.092953,
+        "D6": 0.139925,
+        "F2": 0.065962,
+        "F6": 0.108266,
+        "B6": 0.027383
+      },
+      "confidence": 0.193,
+      "latency_ms": 401.07,
+      "input_tokens": 349,
+      "output_tokens": 0,
+      "total_tokens": 349,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 6,
+          "white": 7,
+          "empty": 51
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 10,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "E2",
+      "legal_moves": [
+        "B3",
+        "B4",
+        "C2",
+        "C3",
+        "D2",
+        "E2",
+        "F2",
+        "G2"
+      ],
+      "probabilities": {
+        "C2": 0.132357,
+        "C3": 0.142147,
+        "B3": 0.103797,
+        "G2": 0.118448,
+        "F2": 0.107904,
+        "B4": 0.119975,
+        "E2": 0.145501,
+        "D2": 0.129871
+      },
+      "confidence": 0.1455,
+      "latency_ms": 310.9,
+      "input_tokens": 333,
+      "output_tokens": 0,
+      "total_tokens": 333,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 4,
+          "white": 10,
+          "empty": 50
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 11,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "E6",
+      "legal_moves": [
+        "B6",
+        "C6",
+        "D1",
+        "D6",
+        "E6",
+        "F1",
+        "F2",
+        "F6",
+        "G4",
+        "G6",
+        "H3"
+      ],
+      "probabilities": {
+        "D6": 0.148411,
+        "G4": 0.102059,
+        "D1": 0.037271,
+        "G6": 0.028074,
+        "B6": 0.032719,
+        "C6": 0.116899,
+        "F2": 0.094233,
+        "F6": 0.091553,
+        "H3": 0.072776,
+        "F1": 0.039013,
+        "E6": 0.236991
+      },
+      "confidence": 0.237,
+      "latency_ms": 159.54,
+      "input_tokens": 365,
+      "output_tokens": 0,
+      "total_tokens": 365,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 6,
+          "white": 9,
+          "empty": 49
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 12,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "C6",
+      "legal_moves": [
+        "B4",
+        "B5",
+        "C2",
+        "C3",
+        "C6",
+        "D7",
+        "E7",
+        "F2",
+        "G2",
+        "G4"
+      ],
+      "probabilities": {
+        "D7": 0.117021,
+        "C2": 0.099201,
+        "B4": 0.080276,
+        "G2": 0.113071,
+        "G4": 0.103366,
+        "E7": 0.104755,
+        "C3": 0.084628,
+        "F2": 0.075703,
+        "B5": 0.095169,
+        "C6": 0.12681
+      },
+      "confidence": 0.1268,
+      "latency_ms": 319.53,
+      "input_tokens": 361,
+      "output_tokens": 0,
+      "total_tokens": 361,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 5,
+          "white": 11,
+          "empty": 48
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 13,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "D6",
+      "legal_moves": [
+        "B6",
+        "B7",
+        "C7",
+        "D1",
+        "D6",
+        "E1",
+        "F1",
+        "F2",
+        "F6",
+        "G4",
+        "G6",
+        "H3"
+      ],
+      "probabilities": {
+        "B6": 0.046467,
+        "D1": 0.046014,
+        "F1": 0.036421,
+        "B7": 0.023832,
+        "E1": 0.083952,
+        "D6": 0.184329,
+        "H3": 0.103658,
+        "C7": 0.070007,
+        "G6": 0.040336,
+        "F2": 0.13412,
+        "F6": 0.102119,
+        "G4": 0.128744
+      },
+      "confidence": 0.1843,
+      "latency_ms": 265.47,
+      "input_tokens": 380,
+      "output_tokens": 0,
+      "total_tokens": 380,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 7,
+          "white": 10,
+          "empty": 47
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 14,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "F6",
+      "legal_moves": [
+        "B4",
+        "B5",
+        "C2",
+        "C3",
+        "C7",
+        "D7",
+        "E7",
+        "F2",
+        "F6",
+        "G2",
+        "G4"
+      ],
+      "probabilities": {
+        "G2": 0.063225,
+        "C7": 0.08675,
+        "B5": 0.113803,
+        "F2": 0.062534,
+        "B4": 0.087449,
+        "F6": 0.130094,
+        "C3": 0.076723,
+        "C2": 0.087014,
+        "G4": 0.081926,
+        "E7": 0.08832,
+        "D7": 0.122162
+      },
+      "confidence": 0.1301,
+      "latency_ms": 247.13,
+      "input_tokens": 376,
+      "output_tokens": 0,
+      "total_tokens": 376,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 5,
+          "white": 13,
+          "empty": 46
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 15,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "F2",
+      "legal_moves": [
+        "B5",
+        "B6",
+        "B7",
+        "C7",
+        "D1",
+        "D7",
+        "F1",
+        "F2",
+        "F7",
+        "G4",
+        "G6",
+        "G7",
+        "H3",
+        "H5"
+      ],
+      "probabilities": {
+        "G6": 0.070668,
+        "D1": 0.045099,
+        "F7": 0.03777,
+        "D7": 0.074367,
+        "H3": 0.06682,
+        "B6": 0.067358,
+        "F2": 0.149215,
+        "F1": 0.048402,
+        "H5": 0.119219,
+        "B7": 0.025773,
+        "G4": 0.088642,
+        "B5": 0.098959,
+        "C7": 0.092624,
+        "G7": 0.015085
+      },
+      "confidence": 0.1492,
+      "latency_ms": 335.27,
+      "input_tokens": 410,
+      "output_tokens": 0,
+      "total_tokens": 410,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 7,
+          "white": 12,
+          "empty": 45
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 16,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "G4",
+      "legal_moves": [
+        "B3",
+        "B4",
+        "B5",
+        "C2",
+        "C3",
+        "D2",
+        "E1",
+        "F1",
+        "G1",
+        "G2",
+        "G4"
+      ],
+      "probabilities": {
+        "G1": 0.072127,
+        "D2": 0.100138,
+        "B3": 0.027401,
+        "B5": 0.135815,
+        "B4": 0.102707,
+        "G2": 0.072726,
+        "C3": 0.096409,
+        "G4": 0.139717,
+        "E1": 0.115412,
+        "F1": 0.043364,
+        "C2": 0.094183
+      },
+      "confidence": 0.1397,
+      "latency_ms": 272.64,
+      "input_tokens": 376,
+      "output_tokens": 0,
+      "total_tokens": 376,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 6,
+          "white": 14,
+          "empty": 44
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 17,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "B5",
+      "legal_moves": [
+        "B5",
+        "B6",
+        "B7",
+        "C7",
+        "D2",
+        "D7",
+        "E1",
+        "E7",
+        "F1",
+        "F7",
+        "G2",
+        "G6",
+        "G7",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "H6": 0.038261,
+        "E1": 0.051484,
+        "B7": 0.021312,
+        "G2": 0.065636,
+        "C7": 0.075755,
+        "B5": 0.102361,
+        "H5": 0.070584,
+        "B6": 0.067353,
+        "G7": 0.012936,
+        "G6": 0.076631,
+        "D7": 0.056986,
+        "H4": 0.072107,
+        "H3": 0.07268,
+        "F7": 0.032355,
+        "F1": 0.04563,
+        "E7": 0.067141,
+        "D2": 0.070789
+      },
+      "confidence": 0.1024,
+      "latency_ms": 318.02,
+      "input_tokens": 455,
+      "output_tokens": 0,
+      "total_tokens": 455,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 8,
+          "white": 13,
+          "empty": 43
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 18,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "E1",
+      "legal_moves": [
+        "A4",
+        "A5",
+        "A6",
+        "B3",
+        "B4",
+        "C2",
+        "C3",
+        "D2",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "probabilities": {
+        "A4": 0.106651,
+        "A5": 0.081515,
+        "A6": 0.080346,
+        "D2": 0.056587,
+        "G2": 0.100574,
+        "C2": 0.104347,
+        "C3": 0.096867,
+        "E1": 0.124612,
+        "B3": 0.080414,
+        "F1": 0.069628,
+        "B4": 0.098458
+      },
+      "confidence": 0.1246,
+      "latency_ms": 299.8,
+      "input_tokens": 376,
+      "output_tokens": 0,
+      "total_tokens": 376,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 7,
+          "white": 15,
+          "empty": 42
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 19,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "E7",
+      "legal_moves": [
+        "B7",
+        "C7",
+        "D7",
+        "E7",
+        "F1",
+        "F7",
+        "G1",
+        "G2",
+        "G6",
+        "G7",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "G2": 0.055582,
+        "H3": 0.057792,
+        "C7": 0.105255,
+        "D7": 0.113383,
+        "G1": 0.041285,
+        "E7": 0.120132,
+        "B7": 0.070964,
+        "H4": 0.076527,
+        "F7": 0.071393,
+        "H5": 0.069896,
+        "F1": 0.095961,
+        "G7": 0.02479,
+        "G6": 0.069705,
+        "H6": 0.027337
+      },
+      "confidence": 0.1201,
+      "latency_ms": 294.62,
+      "input_tokens": 410,
+      "output_tokens": 0,
+      "total_tokens": 410,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 12,
+          "white": 11,
+          "empty": 41
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 20,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "A4",
+      "legal_moves": [
+        "A4",
+        "A5",
+        "A6",
+        "B4",
+        "B6",
+        "C2",
+        "C3",
+        "C7",
+        "D2",
+        "D7",
+        "D8",
+        "E8"
+      ],
+      "probabilities": {
+        "D7": 0.062995,
+        "C3": 0.061464,
+        "A4": 0.124918,
+        "E8": 0.042201,
+        "C7": 0.080255,
+        "D8": 0.053313,
+        "C2": 0.093259,
+        "B4": 0.095906,
+        "D2": 0.114148,
+        "A6": 0.094427,
+        "B6": 0.082057,
+        "A5": 0.095058
+      },
+      "confidence": 0.1249,
+      "latency_ms": 326.69,
+      "input_tokens": 391,
+      "output_tokens": 0,
+      "total_tokens": 391,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 11,
+          "white": 13,
+          "empty": 40
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 21,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "B6",
+      "legal_moves": [
+        "A5",
+        "A6",
+        "B6",
+        "B7",
+        "C7",
+        "F1",
+        "G1",
+        "G2",
+        "G6",
+        "G7",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "G6": 0.057312,
+        "G1": 0.043832,
+        "B6": 0.115731,
+        "G7": 0.045865,
+        "G2": 0.060006,
+        "A6": 0.081691,
+        "H3": 0.060325,
+        "C7": 0.08152,
+        "B7": 0.046117,
+        "H6": 0.044815,
+        "F1": 0.070656,
+        "H4": 0.072303,
+        "H2": 0.037699,
+        "H5": 0.075237,
+        "A5": 0.106889
+      },
+      "confidence": 0.1157,
+      "latency_ms": 213.66,
+      "input_tokens": 426,
+      "output_tokens": 0,
+      "total_tokens": 426,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 13,
+          "white": 12,
+          "empty": 39
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 22,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "A6",
+      "legal_moves": [
+        "A6",
+        "A7",
+        "B4",
+        "B7",
+        "C2",
+        "C3",
+        "C7",
+        "D2",
+        "D7",
+        "D8",
+        "E8"
+      ],
+      "probabilities": {
+        "C7": 0.045267,
+        "D2": 0.092731,
+        "E8": 0.059878,
+        "A7": 0.117289,
+        "C3": 0.097586,
+        "D7": 0.089855,
+        "B4": 0.114213,
+        "C2": 0.084999,
+        "D8": 0.062132,
+        "A6": 0.145236,
+        "B7": 0.090814
+      },
+      "confidence": 0.1452,
+      "latency_ms": 260.42,
+      "input_tokens": 377,
+      "output_tokens": 0,
+      "total_tokens": 377,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 9,
+          "white": 17,
+          "empty": 38
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 23,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "A5",
+      "legal_moves": [
+        "A5",
+        "A7",
+        "B7",
+        "C7",
+        "D7",
+        "F1",
+        "F7",
+        "G1",
+        "G2",
+        "G6",
+        "G7",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "B7": 0.082006,
+        "G6": 0.074089,
+        "C7": 0.071155,
+        "H5": 0.064432,
+        "G7": 0.041051,
+        "H3": 0.042013,
+        "G1": 0.04339,
+        "A5": 0.150978,
+        "H4": 0.061673,
+        "D7": 0.049719,
+        "F1": 0.053585,
+        "H2": 0.032468,
+        "G2": 0.037145,
+        "F7": 0.064129,
+        "A7": 0.078211,
+        "H6": 0.053956
+      },
+      "confidence": 0.151,
+      "latency_ms": 288.94,
+      "input_tokens": 440,
+      "output_tokens": 0,
+      "total_tokens": 440,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 11,
+          "white": 16,
+          "empty": 37
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 24,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "C2",
+      "legal_moves": [
+        "B3",
+        "B4",
+        "C2",
+        "C3",
+        "D2",
+        "D8",
+        "E8",
+        "F8"
+      ],
+      "probabilities": {
+        "E8": 0.0889,
+        "C2": 0.167422,
+        "D2": 0.135188,
+        "C3": 0.143362,
+        "B3": 0.074497,
+        "B4": 0.161281,
+        "F8": 0.090868,
+        "D8": 0.138482
+      },
+      "confidence": 0.1674,
+      "latency_ms": 283.91,
+      "input_tokens": 335,
+      "output_tokens": 0,
+      "total_tokens": 335,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 9,
+          "white": 19,
+          "empty": 36
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 25,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "C3",
+      "legal_moves": [
+        "A3",
+        "A7",
+        "B7",
+        "C3",
+        "C7",
+        "D2",
+        "D7",
+        "F1",
+        "F7",
+        "G1",
+        "G2",
+        "G7",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "H4": 0.069592,
+        "H5": 0.068646,
+        "C3": 0.108169,
+        "B7": 0.075448,
+        "H3": 0.044825,
+        "D7": 0.069014,
+        "C7": 0.062022,
+        "A3": 0.078113,
+        "G7": 0.023207,
+        "H6": 0.060764,
+        "D2": 0.105645,
+        "A7": 0.076556,
+        "G2": 0.029728,
+        "G1": 0.017611,
+        "F1": 0.044817,
+        "H2": 0.013987,
+        "F7": 0.051857
+      },
+      "confidence": 0.1082,
+      "latency_ms": 406.17,
+      "input_tokens": 455,
+      "output_tokens": 0,
+      "total_tokens": 455,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 11,
+          "white": 18,
+          "empty": 35
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 26,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "E8",
+      "legal_moves": [
+        "B2",
+        "B3",
+        "B4",
+        "D2",
+        "D8",
+        "E8",
+        "F8"
+      ],
+      "probabilities": {
+        "B4": 0.150617,
+        "B3": 0.136978,
+        "D8": 0.166486,
+        "F8": 0.098378,
+        "E8": 0.171054,
+        "D2": 0.169959,
+        "B2": 0.10653
+      },
+      "confidence": 0.1711,
+      "latency_ms": 302.24,
+      "input_tokens": 321,
+      "output_tokens": 0,
+      "total_tokens": 321,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 10,
+          "white": 20,
+          "empty": 34
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 27,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "A3",
+      "legal_moves": [
+        "A3",
+        "A7",
+        "B1",
+        "B7",
+        "C1",
+        "C7",
+        "D7",
+        "F1",
+        "F7",
+        "F8",
+        "G1",
+        "G2",
+        "G6",
+        "G7",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "B7": 0.078526,
+        "H5": 0.072897,
+        "C7": 0.062519,
+        "G2": 0.033822,
+        "B1": 0.018066,
+        "G1": 0.01182,
+        "A7": 0.058473,
+        "A3": 0.182925,
+        "G7": 0.034697,
+        "H2": 0.025276,
+        "C1": 0.026936,
+        "G6": 0.0517,
+        "F1": 0.031712,
+        "H3": 0.051097,
+        "H6": 0.045805,
+        "F7": 0.038352,
+        "H4": 0.073639,
+        "D7": 0.077494,
+        "F8": 0.024246
+      },
+      "confidence": 0.1829,
+      "latency_ms": 265.24,
+      "input_tokens": 486,
+      "output_tokens": 0,
+      "total_tokens": 486,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 12,
+          "white": 19,
+          "empty": 33
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 28,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "B4",
+      "legal_moves": [
+        "A2",
+        "B2",
+        "B3",
+        "B4",
+        "D2"
+      ],
+      "probabilities": {
+        "B2": 0.226934,
+        "B4": 0.239908,
+        "B3": 0.139977,
+        "D2": 0.176673,
+        "A2": 0.216507
+      },
+      "confidence": 0.2399,
+      "latency_ms": 293.3,
+      "input_tokens": 293,
+      "output_tokens": 0,
+      "total_tokens": 293,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 8,
+          "white": 24,
+          "empty": 32
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 29,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "A7",
+      "legal_moves": [
+        "A7",
+        "B1",
+        "B3",
+        "B7",
+        "C1",
+        "C7",
+        "D7",
+        "F1",
+        "F7",
+        "F8",
+        "G1",
+        "G2",
+        "G6",
+        "G7",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "H3": 0.051124,
+        "F7": 0.031652,
+        "B1": 0.024701,
+        "H2": 0.021812,
+        "H6": 0.038811,
+        "B7": 0.061319,
+        "H4": 0.069567,
+        "D7": 0.041271,
+        "G1": 0.009434,
+        "C1": 0.011595,
+        "G2": 0.021832,
+        "A7": 0.30808,
+        "C7": 0.033296,
+        "G6": 0.031681,
+        "F8": 0.02811,
+        "F1": 0.020914,
+        "B3": 0.116822,
+        "H5": 0.052318,
+        "G7": 0.025661
+      },
+      "confidence": 0.3081,
+      "latency_ms": 385.82,
+      "input_tokens": 485,
+      "output_tokens": 0,
+      "total_tokens": 485,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 13,
+          "white": 20,
+          "empty": 31
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 30,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "D2",
+      "legal_moves": [
+        "B2",
+        "B3",
+        "B7",
+        "D2"
+      ],
+      "probabilities": {
+        "B7": 0.248266,
+        "B3": 0.262239,
+        "B2": 0.193372,
+        "D2": 0.296122
+      },
+      "confidence": 0.2961,
+      "latency_ms": 286.37,
+      "input_tokens": 279,
+      "output_tokens": 0,
+      "total_tokens": 279,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 8,
+          "white": 26,
+          "empty": 30
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 31,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "C7",
+      "legal_moves": [
+        "B2",
+        "B3",
+        "C1",
+        "C7",
+        "D7",
+        "F1",
+        "F8",
+        "G1",
+        "G6",
+        "G7",
+        "H2",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "F1": 0.036461,
+        "G6": 0.041809,
+        "H5": 0.075776,
+        "G7": 0.05439,
+        "H4": 0.078375,
+        "F8": 0.10253,
+        "H2": 0.044398,
+        "B3": 0.120425,
+        "G1": 0.027107,
+        "D7": 0.071501,
+        "C7": 0.153452,
+        "B2": 0.139467,
+        "C1": 0.054309
+      },
+      "confidence": 0.1535,
+      "latency_ms": 157.3,
+      "input_tokens": 395,
+      "output_tokens": 0,
+      "total_tokens": 395,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 11,
+          "white": 24,
+          "empty": 29
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 32,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "B8",
+      "legal_moves": [
+        "B7",
+        "B8",
+        "C8",
+        "D7"
+      ],
+      "probabilities": {
+        "B7": 0.21042,
+        "C8": 0.227796,
+        "D7": 0.274952,
+        "B8": 0.286832
+      },
+      "confidence": 0.2868,
+      "latency_ms": 295.87,
+      "input_tokens": 279,
+      "output_tokens": 0,
+      "total_tokens": 279,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 8,
+          "white": 28,
+          "empty": 28
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 33,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "B3",
+      "legal_moves": [
+        "B3",
+        "C1",
+        "C8",
+        "D8",
+        "F1",
+        "F8",
+        "G1",
+        "G2",
+        "G6",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "D8": 0.087905,
+        "G1": 0.044982,
+        "C8": 0.125144,
+        "G2": 0.059996,
+        "F1": 0.048299,
+        "F8": 0.100772,
+        "B3": 0.226895,
+        "G6": 0.068692,
+        "C1": 0.11091,
+        "H5": 0.072009,
+        "H4": 0.054395
+      },
+      "confidence": 0.2269,
+      "latency_ms": 344.63,
+      "input_tokens": 365,
+      "output_tokens": 0,
+      "total_tokens": 365,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 11,
+          "white": 26,
+          "empty": 27
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 34,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "A2",
+      "legal_moves": [
+        "A2",
+        "B7"
+      ],
+      "probabilities": {
+        "A2": 0.542161,
+        "B7": 0.457839
+      },
+      "confidence": 0.5422,
+      "latency_ms": 281.5,
+      "input_tokens": 251,
+      "output_tokens": 0,
+      "total_tokens": 251,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 10,
+          "white": 28,
+          "empty": 26
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 35,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "A1",
+      "legal_moves": [
+        "A1",
+        "B2",
+        "C1",
+        "C8",
+        "D1",
+        "D8",
+        "F1",
+        "F8",
+        "G1",
+        "G2",
+        "G6",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "A1": 0.203441,
+        "D1": 0.06384,
+        "C8": 0.090135,
+        "H3": 0.068892,
+        "H4": 0.070909,
+        "F8": 0.093424,
+        "G1": 0.028311,
+        "D8": 0.065273,
+        "C1": 0.049297,
+        "H5": 0.059272,
+        "G2": 0.035031,
+        "B2": 0.080525,
+        "G6": 0.042192,
+        "F1": 0.049457
+      },
+      "confidence": 0.2034,
+      "latency_ms": 316.41,
+      "input_tokens": 411,
+      "output_tokens": 0,
+      "total_tokens": 411,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 12,
+          "white": 27,
+          "empty": 25
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 36,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "B7",
+      "legal_moves": [
+        "B7"
+      ],
+      "probabilities": {
+        "B7": 1.0
+      },
+      "confidence": 1.0,
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 8,
+          "white": 32,
+          "empty": 24
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "forced_single_move"
+      }
+    },
+    {
+      "ply": 37,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "F8",
+      "legal_moves": [
+        "C1",
+        "C8",
+        "D1",
+        "D7",
+        "D8",
+        "F1",
+        "F7",
+        "F8",
+        "G1",
+        "G6",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "H4": 0.094514,
+        "F1": 0.0769,
+        "D7": 0.067863,
+        "C1": 0.071383,
+        "F7": 0.045255,
+        "G6": 0.03309,
+        "H3": 0.0661,
+        "H5": 0.086698,
+        "F8": 0.129166,
+        "D8": 0.09114,
+        "G1": 0.036746,
+        "C8": 0.107332,
+        "D1": 0.093814
+      },
+      "confidence": 0.1292,
+      "latency_ms": 283.28,
+      "input_tokens": 395,
+      "output_tokens": 0,
+      "total_tokens": 395,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 11,
+          "white": 30,
+          "empty": 23
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 38,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "G8",
+      "legal_moves": [
+        "D7",
+        "D8",
+        "G8"
+      ],
+      "probabilities": {
+        "D7": 0.356428,
+        "D8": 0.272211,
+        "G8": 0.37136
+      },
+      "confidence": 0.3714,
+      "latency_ms": 342.4,
+      "input_tokens": 265,
+      "output_tokens": 0,
+      "total_tokens": 265,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 10,
+          "white": 32,
+          "empty": 22
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 39,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "D7",
+      "legal_moves": [
+        "C1",
+        "C8",
+        "D1",
+        "D7",
+        "D8",
+        "F1",
+        "F7",
+        "G1",
+        "G6",
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "D8": 0.108875,
+        "F7": 0.065239,
+        "H2": 0.059578,
+        "C8": 0.113842,
+        "D1": 0.077539,
+        "H3": 0.074878,
+        "F1": 0.070091,
+        "C1": 0.063697,
+        "G1": 0.048047,
+        "H5": 0.073924,
+        "D7": 0.126382,
+        "G6": 0.046505,
+        "H4": 0.071401
+      },
+      "confidence": 0.1264,
+      "latency_ms": 317.37,
+      "input_tokens": 396,
+      "output_tokens": 0,
+      "total_tokens": 396,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 15,
+          "white": 28,
+          "empty": 21
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 40,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "A8",
+      "legal_moves": [
+        "A8",
+        "C8",
+        "D8"
+      ],
+      "probabilities": {
+        "C8": 0.159248,
+        "D8": 0.345062,
+        "A8": 0.49569
+      },
+      "confidence": 0.4957,
+      "latency_ms": 315.37,
+      "input_tokens": 265,
+      "output_tokens": 0,
+      "total_tokens": 265,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            -1,
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 13,
+          "white": 31,
+          "empty": 20
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 41,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "C8",
+      "legal_moves": [
+        "B2",
+        "C1",
+        "C8",
+        "D1",
+        "F1",
+        "F7",
+        "G1",
+        "G6",
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "H4": 0.055603,
+        "F7": 0.121135,
+        "G6": 0.057674,
+        "B2": 0.182602,
+        "C1": 0.071985,
+        "D1": 0.0607,
+        "F1": 0.043881,
+        "C8": 0.217739,
+        "H2": 0.047595,
+        "G1": 0.031987,
+        "H5": 0.06954,
+        "H3": 0.039559
+      },
+      "confidence": 0.2177,
+      "latency_ms": 292.3,
+      "input_tokens": 381,
+      "output_tokens": 0,
+      "total_tokens": 381,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            -1,
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 15,
+          "white": 30,
+          "empty": 19
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 42,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "D8",
+      "legal_moves": [
+        "D8"
+      ],
+      "probabilities": {
+        "D8": 1.0
+      },
+      "confidence": 1.0,
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 10,
+          "white": 36,
+          "empty": 18
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "forced_single_move"
+      }
+    },
+    {
+      "ply": 43,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "B2",
+      "legal_moves": [
+        "B2",
+        "C1",
+        "D1",
+        "F1",
+        "F7",
+        "G1",
+        "G2",
+        "G6",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "B2": 0.221568,
+        "F7": 0.085167,
+        "C1": 0.109192,
+        "H3": 0.071493,
+        "G1": 0.052238,
+        "D1": 0.08829,
+        "G6": 0.055551,
+        "F1": 0.10023,
+        "G2": 0.065485,
+        "H5": 0.0812,
+        "H4": 0.069584
+      },
+      "confidence": 0.2216,
+      "latency_ms": 280.63,
+      "input_tokens": 366,
+      "output_tokens": 0,
+      "total_tokens": 366,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 13,
+          "white": 34,
+          "empty": 17
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 44,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "B1",
+      "legal_moves": [
+        "B1"
+      ],
+      "probabilities": {
+        "B1": 1.0
+      },
+      "confidence": 1.0,
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 9,
+          "white": 39,
+          "empty": 16
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "forced_single_move"
+      }
+    },
+    {
+      "ply": 45,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "G7",
+      "legal_moves": [
+        "C1",
+        "D1",
+        "F1",
+        "F7",
+        "G1",
+        "G2",
+        "G6",
+        "G7",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "H4": 0.069106,
+        "F1": 0.074345,
+        "G2": 0.052639,
+        "G1": 0.123239,
+        "H3": 0.062084,
+        "F7": 0.089532,
+        "H5": 0.067705,
+        "G7": 0.150925,
+        "G6": 0.074995,
+        "D1": 0.107597,
+        "C1": 0.127834
+      },
+      "confidence": 0.1509,
+      "latency_ms": 165.64,
+      "input_tokens": 365,
+      "output_tokens": 0,
+      "total_tokens": 365,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 15,
+          "white": 34,
+          "empty": 15
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 46,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "F7",
+      "legal_moves": [
+        "F7",
+        "G6",
+        "H6"
+      ],
+      "probabilities": {
+        "G6": 0.319639,
+        "F7": 0.342634,
+        "H6": 0.337726
+      },
+      "confidence": 0.3426,
+      "latency_ms": 334.61,
+      "input_tokens": 265,
+      "output_tokens": 0,
+      "total_tokens": 265,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 14,
+          "white": 36,
+          "empty": 14
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 47,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "C1",
+      "legal_moves": [
+        "C1",
+        "D1",
+        "F1",
+        "G1",
+        "G2",
+        "G6",
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "probabilities": {
+        "G1": 0.070272,
+        "G2": 0.076706,
+        "F1": 0.086748,
+        "D1": 0.097391,
+        "H5": 0.101378,
+        "H3": 0.111164,
+        "C1": 0.134653,
+        "H2": 0.094088,
+        "G6": 0.131508,
+        "H4": 0.096091
+      },
+      "confidence": 0.1347,
+      "latency_ms": 287.54,
+      "input_tokens": 351,
+      "output_tokens": 0,
+      "total_tokens": 351,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 17,
+          "white": 34,
+          "empty": 13
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 48,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "D1",
+      "legal_moves": [
+        "D1",
+        "G6",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "probabilities": {
+        "G6": 0.117145,
+        "H7": 0.262881,
+        "H8": 0.233792,
+        "D1": 0.291535,
+        "H6": 0.094647
+      },
+      "confidence": 0.2915,
+      "latency_ms": 170.42,
+      "input_tokens": 293,
+      "output_tokens": 0,
+      "total_tokens": 293,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 16,
+          "white": 36,
+          "empty": 12
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 49,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "F1",
+      "legal_moves": [
+        "F1",
+        "G1",
+        "G2",
+        "G6",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "G6": 0.10547,
+        "G2": 0.068149,
+        "F1": 0.230043,
+        "G1": 0.078189,
+        "H6": 0.106134,
+        "H5": 0.126074,
+        "H4": 0.105598,
+        "H3": 0.106597,
+        "H2": 0.073746
+      },
+      "confidence": 0.23,
+      "latency_ms": 171.1,
+      "input_tokens": 336,
+      "output_tokens": 0,
+      "total_tokens": 336,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 23,
+          "white": 30,
+          "empty": 11
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 50,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "G6",
+      "legal_moves": [
+        "G6",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "probabilities": {
+        "G6": 0.300229,
+        "H6": 0.188862,
+        "H7": 0.223694,
+        "H8": 0.287215
+      },
+      "confidence": 0.3002,
+      "latency_ms": 300.36,
+      "input_tokens": 279,
+      "output_tokens": 0,
+      "total_tokens": 279,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ],
+        "counts": {
+          "black": 22,
+          "white": 32,
+          "empty": 10
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 51,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "H8",
+      "legal_moves": [
+        "G1",
+        "G2",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "probabilities": {
+        "H6": 0.048179,
+        "G1": 0.312146,
+        "H2": 0.039485,
+        "H7": 0.099754,
+        "H4": 0.030694,
+        "G2": 0.073812,
+        "H5": 0.027936,
+        "H8": 0.336761,
+        "H3": 0.031232
+      },
+      "confidence": 0.3368,
+      "latency_ms": 187.23,
+      "input_tokens": 336,
+      "output_tokens": 0,
+      "total_tokens": 336,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 25,
+          "white": 30,
+          "empty": 9
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 52,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "H7",
+      "legal_moves": [
+        "H6",
+        "H7"
+      ],
+      "probabilities": {
+        "H7": 0.519727,
+        "H6": 0.480273
+      },
+      "confidence": 0.5197,
+      "latency_ms": 277.92,
+      "input_tokens": 250,
+      "output_tokens": 0,
+      "total_tokens": 250,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 24,
+          "white": 32,
+          "empty": 8
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 53,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "G1",
+      "legal_moves": [
+        "G1",
+        "G2",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "H4": 0.071853,
+        "H3": 0.112694,
+        "H6": 0.15828,
+        "G2": 0.093502,
+        "H2": 0.127901,
+        "H5": 0.088062,
+        "G1": 0.347708
+      },
+      "confidence": 0.3477,
+      "latency_ms": 280.41,
+      "input_tokens": 305,
+      "output_tokens": 0,
+      "total_tokens": 305,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 27,
+          "white": 30,
+          "empty": 7
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 54,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "G2",
+      "legal_moves": [
+        "G2"
+      ],
+      "probabilities": {
+        "G2": 1.0
+      },
+      "confidence": 1.0,
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 25,
+          "white": 33,
+          "empty": 6
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "forced_single_move"
+      }
+    },
+    {
+      "ply": 55,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "H1",
+      "legal_moves": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "H6": 0.068951,
+        "H5": 0.063765,
+        "H2": 0.161693,
+        "H3": 0.076842,
+        "H1": 0.551599,
+        "H4": 0.07715
+      },
+      "confidence": 0.5516,
+      "latency_ms": 162.41,
+      "input_tokens": 290,
+      "output_tokens": 0,
+      "total_tokens": 290,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 31,
+          "white": 28,
+          "empty": 5
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 56,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "H2",
+      "legal_moves": [
+        "H2"
+      ],
+      "probabilities": {
+        "H2": 1.0
+      },
+      "confidence": 1.0,
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 30,
+          "white": 30,
+          "empty": 4
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "forced_single_move"
+      }
+    },
+    {
+      "ply": 57,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "H3",
+      "legal_moves": [
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "H3": 0.304371,
+        "H6": 0.242612,
+        "H5": 0.22793,
+        "H4": 0.225087
+      },
+      "confidence": 0.3044,
+      "latency_ms": 260.08,
+      "input_tokens": 260,
+      "output_tokens": 0,
+      "total_tokens": 260,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 34,
+          "white": 27,
+          "empty": 3
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 58,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "H4",
+      "legal_moves": [
+        "H4"
+      ],
+      "probabilities": {
+        "H4": 1.0
+      },
+      "confidence": 1.0,
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 33,
+          "white": 29,
+          "empty": 2
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "forced_single_move"
+      }
+    },
+    {
+      "ply": 59,
+      "player": "black",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "H5",
+      "legal_moves": [
+        "H5",
+        "H6"
+      ],
+      "probabilities": {
+        "H6": 0.467589,
+        "H5": 0.532411
+      },
+      "confidence": 0.5324,
+      "latency_ms": 173.44,
+      "input_tokens": 230,
+      "output_tokens": 0,
+      "total_tokens": 230,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 38,
+          "white": 25,
+          "empty": 1
+        },
+        "turn": "white"
+      },
+      "extra": {
+        "mode": "1ply_choice"
+      }
+    },
+    {
+      "ply": 60,
+      "player": "white",
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "H6",
+      "legal_moves": [
+        "H6"
+      ],
+      "probabilities": {
+        "H6": 1.0
+      },
+      "confidence": 1.0,
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "retries": 0,
+      "illegal_attempts": 0,
+      "fallback_used": false,
+      "error": null,
+      "board_after": {
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        "counts": {
+          "black": 37,
+          "white": 27,
+          "empty": 0
+        },
+        "turn": "black"
+      },
+      "extra": {
+        "mode": "forced_single_move"
+      }
+    }
+  ],
+  "pgn": null,
+  "summary": {
+    "by_player": {
+      "black": {
+        "moves": 30,
+        "mean_latency_ms": 269.91,
+        "median_latency_ms": 281.95,
+        "p95_latency_ms": 401.07,
+        "total_tokens": 10984,
+        "input_tokens": 10984,
+        "output_tokens": 0,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "mean_confidence": 0.2287
+      },
+      "white": {
+        "moves": 30,
+        "mean_latency_ms": 220.99,
+        "median_latency_ms": 282.71,
+        "p95_latency_ms": 342.4,
+        "total_tokens": 7115,
+        "input_tokens": 7115,
+        "output_tokens": 0,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "mean_confidence": 0.4347
+      }
+    }
+  }
+}

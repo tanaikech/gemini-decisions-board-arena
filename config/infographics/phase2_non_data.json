@@ -1,0 +1,45 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": "gemini-nano-banana-3",
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Clean modern editorial technical infographic on a crisp warm off-white background. Flat vector-inspired diagram design with generous whitespace, subtle rounded bordered cards, crisp sans-serif typography, slate blue, muted teal, soft indigo, warm amber, and charcoal accents. High legibility, balanced alignment, zero clutter, zero overlapping text, no hex color codes printed anywhere on the image, no watermarks, no gibberish.",
+  "items": [
+    {
+      "id": "fig1_hero_en",
+      "filename": "fig1_hero_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a striking, clean editorial hero banner titled 'Gemini Decisions API: Board Game Benchmark'. Subtitle: 'Othello & Chess: Decisions Models vs. Standard Generation Models'. Left side: two clean isometric/flat-styled square game boards side by side — a green Othello 8x8 board with black and white discs, and a slate-and-cream Chess 8x8 board with minimalist chess pieces. Center: a clean subtle 'VS' badge above a stylized four-pointed sparkle emblem. Right side: two stacked comparison cards. Top card (soft teal border) labeled 'Decisions API' with three short pills: 'gemini-decision-2', 'gemini-decision-1', and 'Structured Choice / Score'. Bottom card (soft slate border) labeled 'Standard Gen API' with four short pills: 'gemini-3.8-flash', 'gemini-4-hydrogen', 'gemini-4-helium', and 'Text JSON + Retry Guard'. Quiet footer note in small gray text: 'Paired Black/White Swaps • 36 Benchmark Games • Zero Output Tokens for Decisions API'."
+    },
+    {
+      "id": "fig1_hero_ja",
+      "filename": "fig1_hero_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a striking, clean editorial hero banner in Japanese. Title: 'Gemini Decisions API ボードゲーム検証'. Subtitle: 'オセロ・チェスで比較する Decisions API と通常生成モデル'. Left side: two clean flat-styled square game boards side by side — a green Othello 8x8 board with black and white discs, and a slate-and-cream Chess 8x8 board with minimalist chess pieces. Center: a clean subtle 'VS' badge above a stylized four-pointed sparkle emblem. Right side: two stacked comparison cards. Top card (soft teal border) labeled 'Decisions API' with three short pills: 'gemini-decision-2', 'gemini-decision-1', and 'choice / score 出力'. Bottom card (soft slate border) labeled '通常生成 API' with four short pills: 'gemini-3.8-flash', 'gemini-4-hydrogen', 'gemini-4-helium', and 'JSON生成 + リトライ'. Quiet footer note in small gray text: '先手・後手入替ペア対戦 • 全36試合 • Decisions APIは出力トークン0'."
+    },
+    {
+      "id": "fig2_architecture_en",
+      "filename": "fig2_architecture_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean horizontal system architecture diagram titled 'System Architecture: Benchmark, Replay & Web UI'. Subtitle: 'End-to-End Deterministic Evaluation Pipeline'. Arrange 4 clean rounded cards left-to-right connected by crisp bidirectional or directional arrows. Card 1 (soft blue border) labeled '1. CLI Benchmark': minimalist terminal icon, bullets 'Deterministic Engines', 'Paired Color Swaps', 'Resume Checkpoints'. Arrow labeled 'Save Logs' to Card 2. Card 2 (soft amber border) labeled '2. Replay Storage': minimalist file icon, bullets 'replays/*.json (v1.0.0)', 'Chess PGN Files', 'Latency & Token Metrics'. Bidirectional arrow labeled 'Load / Replay' between Card 2 and Card 3. Card 3 (soft teal border) labeled '3. FastAPI Web UI': minimalist browser icon, bullets 'EN / JA Toggle', 'Live Human vs AI', 'Speed & Probability View'. Arrow labeled 'Render Frames' from Card 2/3 to Card 4. Card 4 (soft indigo border) labeled '4. Video Exporter': minimalist film icon, bullets 'MP4 (ffmpeg libx264)', 'GIF Fallback (Pillow)', '1280x720 Replay Video'. Bottom subtle gray caption strip: 'Shared replay schema guarantees identical rendering across CLI stats, Web UI, and exported videos.'"
+    },
+    {
+      "id": "fig2_architecture_ja",
+      "filename": "fig2_architecture_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean horizontal system architecture diagram in Japanese. Title: 'システム構成：検証・リプレイ・Web UI'. Subtitle: '再現性を重視した評価パイプライン全体像'. Arrange 4 clean rounded cards left-to-right connected by crisp arrows. Card 1 (soft blue border) labeled '1. CLI ベンチマーク': minimalist terminal icon, bullets '決定論的ゲームエンジン', '先手・後手入替対戦', '中断再開 (--resume)'. Arrow labeled 'ログ保存' to Card 2. Card 2 (soft amber border) labeled '2. リプレイ保存': minimalist file icon, bullets 'replays/*.json (v1.0.0)', 'チェス PGN ファイル', '遅延・トークン記録'. Bidirectional arrow labeled '読込・再生' between Card 2 and Card 3. Card 3 (soft teal border) labeled '3. FastAPI Web UI': minimalist browser icon, bullets 'EN / JA 切替', '人間 vs AI 対局', '確率・遅延パネル表示'. Arrow labeled '動画出力' from Card 3 to Card 4. Card 4 (soft indigo border) labeled '4. 動画エクスポート': minimalist film icon, bullets 'MP4 (ffmpeg libx264)', 'GIF フォールバック', '1280x720 リプレイ'. Bottom subtle gray caption strip: '共通リプレイスキーマにより、統計・Web再生・動画出力の整合性を維持。'"
+    },
+    {
+      "id": "fig3_algorithm_en",
+      "filename": "fig3_algorithm_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean technical workflow comparison diagram titled 'Move Selection Logic: Decisions API vs. Standard Gen'. Subtitle: 'Shared Legal-Move Enumeration Branching Into Two AI Paths'. At the far left, a single entry card (charcoal border) labeled 'Board State': minimalist grid icon, text 'Deterministic Engine Enumerates All Legal Moves'. From this card, split into two clear parallel horizontal lanes. TOP LANE (soft teal highlight) labeled 'Path A: Gemini Decisions API (Zero Output Tokens)': three sub-cards side by side inside the lane: 'Easy' ('Weighted Sampling from choice Probs'), 'Normal' ('1-Ply argmax choice Over Legal Moves'), 'Hard' ('2-Ply Beam + Batched score <= 1,000 Q'). End of top lane arrow to green pill 'Guaranteed Legal Move (0 Retries)'. BOTTOM LANE (soft slate highlight) labeled 'Path B: Standard Generation API (generateContent)': three sequential steps with arrows: '1. Prompt + Legal List' -> '2. Parse JSON Move' -> '3. Illegal? Retry Loop (up to 3x with feedback)'. End of bottom lane arrow to amber pill 'Fallback if 3 Retries Fail'. Crisp spacing, zero overlapping arrows."
+    },
+    {
+      "id": "fig3_algorithm_ja",
+      "filename": "fig3_algorithm_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean technical workflow comparison diagram in Japanese. Title: '着手選択ロジック：Decisions API vs 通常生成モデル'. Subtitle: '共通の合法手列挙から2つの推論経路へ分岐'. At the far left, a single entry card (charcoal border) labeled '盤面状態': minimalist grid icon, text '決定論的エンジンが合法手を全列挙'. From this card, split into two clear parallel horizontal lanes. TOP LANE (soft teal highlight) labeled '経路A：Gemini Decisions API（出力トークン 0）': three sub-cards side by side inside the lane: 'Easy' ('choice確率で重み付き抽選'), 'Normal' ('合法手から1手読み choice'), 'Hard' ('2手ビーム + score一括 <= 1,000問'). End of top lane arrow to green pill '必ず合法手を選択 (リトライ0)'. BOTTOM LANE (soft slate highlight) labeled '経路B：通常生成 API（generateContent）': three sequential steps with arrows: '1. 盤面・合法手を入力' -> '2. JSONから手を抽出' -> '3. 不正手は再試行 (最大3回)'. End of bottom lane arrow to amber pill '3回失敗時はフォールバック'. Crisp spacing, zero overlapping arrows."
+    }
+  ]
+}

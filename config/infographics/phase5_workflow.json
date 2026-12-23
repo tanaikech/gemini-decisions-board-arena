@@ -1,0 +1,21 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": "gemini-nano-banana-3",
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Richly illustrated, beginner-friendly modern editorial technical workflow diagram on a crisp warm off-white background. Refined flat vector-inspired icons, rounded bordered cards with gentle shadows, generous whitespace, crisp sans-serif typography, slate blue, teal-blue, soft green, purple, warm amber, and charcoal accents. Zero clutter, zero overlapping text, exact numbers and labels as written, no hex color codes printed anywhere on the image, no watermarks, no gibberish.",
+  "items": [
+    {
+      "id": "fig3b_decisions_workflow_en",
+      "filename": "fig3b_decisions_workflow_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean, richly illustrated 4-step horizontal workflow infographic titled 'How Gemini Decisions API Picks a Board Game Move'. Subtitle: 'Step-by-Step Pipeline Across Easy, Normal, and Hard Difficulty Levels'. STRICT BOARD SEPARATION: tiny Othello icon has ONLY flat circular black/white discs (zero chess pieces); tiny Chess icon has ONLY chess pieces (zero Othello discs). STEP 1 (left card, charcoal/slate accent) labeled '1. Legal Moves (Python)': show two tiny separate mini board icons (green Othello disc grid + cream/slate Chess piece grid) pointing to a clean pill 'Legal moves list (≤ 255): D3, C4, E6...'. Arrow right to STEP 2 (center-left card, blue accent) labeled '2. 1-Ply choice Call': show a glowing four-pointed Gemini sparkle icon, endpoint label 'v1beta/decisions', a mini horizontal bar chart labeled 'D3: 72%' (long blue bar), 'C4: 18%' (short bar), 'E6: 5%' (tiny bar) with tiny subtitle 'over legal moves', and two crisp badges: '0 output tokens' and 'Illegal moves impossible'. Branching arrows right to STEP 3 (wide center-right section with 3 stacked colorful illustrated cards) labeled '3. Choose by Difficulty': Top card (soft amber/green) labeled 'Easy (Web UI casual)': minimalist dice icon → 'Weighted random pick from top 5'. Middle card (soft blue) labeled 'Normal (1 call/move)': target/crown icon → 'Pick top probability (argmax)'. Bottom card (soft purple, taller) labeled 'Hard (2 calls/move)': branching tree icon → 'Keep top 6 moves × ≤ 6 opponent replies (max 36 leaves, ≤ 1,000 Q/req)' → '1 batched score (7-level rubric)' → 'Minimax: best worst-case reply'. Converging arrows right to STEP 4 (far-right card, teal/green accent) labeled '4. Update & Log': bold green checkmark icon → 'Python engine applies move' + 'Logs JSON / PGN replay'."
+    },
+    {
+      "id": "fig3b_decisions_workflow_ja",
+      "filename": "fig3b_decisions_workflow_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean, richly illustrated 4-step horizontal workflow infographic in Japanese titled 'Gemini Decisions API が1手を選ぶ仕組み'. Subtitle: 'Easy・Normal・Hard 難易度別の処理フロー全体像'. STRICT BOARD SEPARATION: tiny Othello icon has ONLY flat circular black/white discs (zero chess pieces); tiny Chess icon has ONLY chess pieces (zero Othello discs). STEP 1 (left card, charcoal/slate accent) labeled '1. 合法手の列挙（Python）': show two tiny separate mini board icons (green Othello disc grid + cream/slate Chess piece grid) pointing to a clean pill '合法手リスト（最大255手）: D3, C4, E6...'. Arrow right to STEP 2 (center-left card, blue accent) labeled '2. 1手読み choice 呼び出し': show a glowing four-pointed Gemini sparkle icon, endpoint label 'v1beta/decisions', a mini 3-bar probability chart over legal moves, and two crisp badges: '出力トークン 0' and '非合法手は選択不可'. Branching arrows right to STEP 3 (wide center-right section with 3 stacked colorful illustrated cards) labeled '3. 難易度ごとの分岐': Top card (soft amber/green) labeled 'Easy（Web UI 気軽に対局）': minimalist dice icon → '上位5候補から確率で重み付き抽選'. Middle card (soft blue) labeled 'Normal（1回呼出/手）': target/crown icon → '最上位確率（argmax）を即採用'. Bottom card (soft purple, taller) labeled 'Hard（2回呼出/手）': branching tree icon → '上位6手 × 相手の応手最大6手（最大36葉・≤1,000問/回）' → 'score 一括評価（7段階基準）' → 'ミニマックスで最善手を選択'. Converging arrows right to STEP 4 (far-right card, teal/green accent) labeled '4. 盤面更新・記録': bold green checkmark icon → 'Python エンジンが手を適用' + 'JSON / PGN に記録'."
+    }
+  ]
+}

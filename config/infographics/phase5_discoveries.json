@@ -1,0 +1,21 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": "gemini-nano-banana-3",
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Richly illustrated modern editorial 2x3 card-grid infographic on a crisp warm off-white background. Flat vector-inspired friendly icons inside soft colored circular badges, clean white rounded cards with subtle shadows and colored top accents, generous whitespace, crisp sans-serif typography. Color palette: royal blue, teal, purple, soft green, warm orange-amber, indigo, and charcoal text. Zero clutter, zero overlapping text, exact numbers and labels as written, NO percent signs, NO hex color codes printed anywhere on the image, no watermarks, no gibberish.",
+  "items": [
+    {
+      "id": "fig8_six_discoveries_en",
+      "filename": "fig8_six_discoveries_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a beautiful, richly illustrated 2x3 editorial summary grid titled 'Six Discoveries From 60 Board Game Matches'. Subtitle: 'Practical Lessons for Building Fast, Reliable, Cost-Aware Gemini AI Systems'. Arrange 6 equal-sized white rounded cards in 2 rows × 3 columns, each with a friendly illustrated icon badge, bold number + short title, and 1–2 concise lines of text: ROW 1: Card 1 (blue accent, trophy/up-arrow icon): '1. Generational Leap' | 'd2:normal beat d1:normal 8–0' | 'Othello 4–0, Chess 4–0 • 0 retries, 0 out tokens'. Card 2 (purple accent, branching-tree icon): '2. Search > Model Age' | 'd1:hard beat d2:easy 7–0–1' | '2-ply search at 0.59–0.68 s/move beat top-5 sampling'. Card 3 (orange accent, balance-scale icon): '3. Strength vs. Speed/Cost' | '3.8-flash swept d2:normal 8–0' | '22–24× slower & 21–66× pricier per game'. ROW 2: Card 4 (green/teal accent, shield-checkmark icon): '4. Zero-Retry Guardrails' | '2,063 Decisions API moves' | '0 retries • 0 fallbacks • 0 output tokens'. Card 5 (amber accent, scissors/hourglass icon): '5. Thinking Cap Trap' | '*maxOutputTokens=512 (thinking on)' | 'h4: 1,436/348 • he4: 1,419/350 • ne4: 819/196'. Card 6 (indigo accent, swap-arrows/film icon): '6. Look Beyond 1 Replay' | 'd2 vs he4 Othello: 2–2 tie' | 'Repeated 42–22 & 58–6 — inspect full paired series!'. Subtle bottom gray footnote: '*Card 5 reflects our locked harness config choice (maxOutputTokens=512), not a Gemini API specification limit.'"
+    },
+    {
+      "id": "fig8_six_discoveries_ja",
+      "filename": "fig8_six_discoveries_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a beautiful, richly illustrated 2x3 editorial summary grid in Japanese (use strictly JAPANESE kanji — e.g. '遅延', NEVER simplified Chinese!) titled '全60試合から見えた6つの新しい発見と学び'. Subtitle: '高速・低コスト・堅牢な Gemini AI 設計のための実践ポイント'. Arrange 6 equal-sized white rounded cards in 2 rows × 3 columns, each with a friendly illustrated icon badge, bold number + short title, and 1–2 concise lines of text: ROW 1: Card 1 (blue accent, trophy/up-arrow icon): '1. 世代差の進化' | 'd2:normal が d1:normal に 8–0' | 'オセロ4–0・チェス4–0 • 再試行0・出力0トークン'. Card 2 (purple accent, branching-tree icon): '2. 探索 > 世代差' | 'd1:hard が d2:easy に 7–0–1' | '2手読み（0.59〜0.68秒/手）が上位5抽選に勝利'. Card 3 (orange accent, balance-scale icon): '3. 強さ vs 速度・コスト' | '3.8-flash が d2:normal に 8–0' | '平均遅延 22〜24×・1試合コスト 21〜66×'. ROW 2: Card 4 (green/teal accent, shield-checkmark icon): '4. リトライ 0 の堅牢性' | 'Decisions API 計2,063手' | '再試行0 • フォールバック0 • 出力0トークン'. Card 5 (amber accent, scissors/hourglass icon): '5. 思考トークン上限の罠' | '※maxOutputTokens=512（思考ON）' | 'h4: 1,436/348 • he4: 1,419/350 • ne4: 819/196'. Card 6 (indigo accent, swap-arrows/film icon): '6. 1試合だけで判断しない' | 'd2 対 he4 オセロは 2–2' | '42–22 と 58–6 が再現：ペア全試合で確認必須'. Subtle bottom gray footnote: '※発見5はAPI仕様上限ではなく、固定ハーネス設定（maxOutputTokens=512）による途中切断の影響。'"
+    }
+  ]
+}

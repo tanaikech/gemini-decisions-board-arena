@@ -1,0 +1,21 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": "gemini-nano-banana-3",
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Ultra-sleek, cinematic, photorealistic 3D studio product render on a deep dark obsidian slate background with subtle atmospheric cyan-blue and warm amber rim lighting, soft reflective studio floor, shallow depth of field, high-end architectural visualization aesthetic. Ultra-clean uncluttered composition, NO cluttered flat infographic boxes, NO bottom summary stat pills, NO hex color codes, NO watermarks, NO gibberish.",
+  "items": [
+    {
+      "id": "fig1_hero_en",
+      "filename": "fig1_hero_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a breathtaking cinematic dark-studio 3D hero illustration titled at the top in crisp clean white sans-serif typography: 'Gemini Decisions API in Othello & Chess'. Subtle thin glowing cyan-and-amber horizon accent behind the title. Centerpiece: TWO realistic glossy 3D game boards angled gracefully side by side on a dark reflective studio surface with generous breathing room between them (NO 'VS' badge between the boards!). STRICT GAME-BOARD SEPARATION: LEFT board is a realistic 3D Othello board made of deep emerald-green felt with a beveled dark aluminum frame containing ONLY glossy black and white circular Othello discs in a mid-game position (absolutely NO chess pieces anywhere on or near the green board!). RIGHT board is a realistic 3D Chess board made of smoked obsidian glass and brushed silver/frosted squares containing ONLY sculpted metallic and frosted-glass 3D chess pieces in a dramatic mid-game position (absolutely NO round Othello discs anywhere on or near the chess board!). Near the bottom, floating subtly on a clean uncluttered dark area (NO tall boxed cards, NO stat pills!), display the EXACT 6 competing model names in crisp, evenly spaced, highly legible translucent glass pill chips (2 subtle cyan-blue rim chips on the left, 4 subtle warm-amber rim chips on the right): 'gemini-decision-2', 'gemini-decision-1', 'gemini-3.8-flash', 'gemini-4-hydrogen', 'gemini-4-helium', 'gemini-4-neon'. Do NOT print generic labels like 'Standard Gen' or 'Decisions API' pills, and do NOT print any stats or extra bottom badges. Double-check every single letter of all 6 model names for zero typos."
+    },
+    {
+      "id": "fig1_hero_ja",
+      "filename": "fig1_hero_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a breathtaking cinematic dark-studio 3D hero illustration with crisp clean white Japanese sans-serif typography at the top (strictly JAPANESE characters, zero simplified Chinese!): 'Gemini Decisions API でオセロとチェスに挑戦'. Subtle thin glowing cyan-and-amber horizon accent behind the title. Centerpiece: TWO realistic glossy 3D game boards angled gracefully side by side on a dark reflective studio surface with generous breathing room between them (NO 'VS' badge between the boards!). STRICT GAME-BOARD SEPARATION: LEFT board is a realistic 3D Othello board made of deep emerald-green felt with a beveled dark aluminum frame containing ONLY glossy black and white circular Othello discs in a mid-game position (absolutely NO chess pieces anywhere on or near the green board!). RIGHT board is a realistic 3D Chess board made of smoked obsidian glass and brushed silver/frosted squares containing ONLY sculpted metallic and frosted-glass 3D chess pieces in a dramatic mid-game position (absolutely NO round Othello discs anywhere on or near the chess board!). Near the bottom, floating subtly on a clean uncluttered dark area (NO tall boxed cards, NO stat pills!), display the EXACT 6 competing model names in crisp, evenly spaced, highly legible translucent glass pill chips (2 subtle cyan-blue rim chips on the left, 4 subtle warm-amber rim chips on the right): 'gemini-decision-2', 'gemini-decision-1', 'gemini-3.8-flash', 'gemini-4-hydrogen', 'gemini-4-helium', 'gemini-4-neon'. Do NOT print generic labels like '通常生成モデル' or 'Decisions API' pills, and do NOT print any stats or extra bottom badges. Double-check every single letter of all 6 model names for zero typos."
+    }
+  ]
+}

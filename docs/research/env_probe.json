@@ -1,0 +1,374 @@
+{
+  "probed_at": "2026-12-19T03:37:03.073177+00:00",
+  "gemini_api_key_set": true,
+  "models_probe_error": null,
+  "total_models_count": 76,
+  "decision_models": [
+    "gemini-decision-1",
+    "gemini-decision-2"
+  ],
+  "nano_banana_models": [
+    "gemini-nano-banana-2.1",
+    "gemini-nano-banana-3",
+    "nano-banana-pro-preview"
+  ],
+  "hydrogen_neon_models": [
+    "gemini-4-helium",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "gemini-helium"
+  ],
+  "notable_generation_models": [
+    "gemini-2.5-computer-use-preview-10-2025",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-image",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash-native-audio-latest",
+    "gemini-2.5-flash-native-audio-preview-09-2025",
+    "gemini-2.5-flash-native-audio-preview-12-2025",
+    "gemini-2.5-flash-preview-tts",
+    "gemini-2.5-pro",
+    "gemini-2.5-pro-preview-tts",
+    "gemini-3-flash-preview",
+    "gemini-3-pro-image",
+    "gemini-3-pro-image-preview",
+    "gemini-3.1-flash-image",
+    "gemini-3.1-flash-image-preview",
+    "gemini-3.1-flash-lite",
+    "gemini-3.1-flash-lite-image",
+    "gemini-3.1-flash-lite-preview",
+    "gemini-3.1-flash-live-preview",
+    "gemini-3.1-flash-tts-preview",
+    "gemini-3.1-pro-preview",
+    "gemini-3.1-pro-preview-customtools",
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-live-translate-preview",
+    "gemini-3.5-transcribe",
+    "gemini-3.5-transcribe-live",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "gemini-3.8-flash-lite-tts",
+    "gemini-3.8-flash-tts",
+    "gemini-3.8-live",
+    "gemini-3.8-live-extended-thinking",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "gemini-flash-latest",
+    "gemini-flash-lite-latest",
+    "gemini-omni-1.1-flash",
+    "gemini-omni-1.2-flash",
+    "gemini-omni-flash-preview",
+    "gemini-pro-latest"
+  ],
+  "all_gemini_generation_models": [
+    "gemini-2.5-computer-use-preview-10-2025",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-image",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash-native-audio-latest",
+    "gemini-2.5-flash-native-audio-preview-09-2025",
+    "gemini-2.5-flash-native-audio-preview-12-2025",
+    "gemini-2.5-flash-preview-tts",
+    "gemini-2.5-pro",
+    "gemini-2.5-pro-preview-tts",
+    "gemini-3-flash-preview",
+    "gemini-3-pro-image",
+    "gemini-3-pro-image-preview",
+    "gemini-3.1-flash-image",
+    "gemini-3.1-flash-image-preview",
+    "gemini-3.1-flash-lite",
+    "gemini-3.1-flash-lite-image",
+    "gemini-3.1-flash-lite-preview",
+    "gemini-3.1-flash-live-preview",
+    "gemini-3.1-flash-tts-preview",
+    "gemini-3.1-pro-preview",
+    "gemini-3.1-pro-preview-customtools",
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-live-translate-preview",
+    "gemini-3.5-transcribe",
+    "gemini-3.5-transcribe-live",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "gemini-3.8-flash-lite-tts",
+    "gemini-3.8-flash-tts",
+    "gemini-3.8-live",
+    "gemini-3.8-live-extended-thinking",
+    "gemini-4-argon",
+    "gemini-4-carbon",
+    "gemini-4-helium",
+    "gemini-4-hydrogen",
+    "gemini-4-live",
+    "gemini-4-live-translate",
+    "gemini-4-neon",
+    "gemini-embedding-001",
+    "gemini-embedding-2",
+    "gemini-embedding-2-preview",
+    "gemini-flash-latest",
+    "gemini-flash-lite-latest",
+    "gemini-helium",
+    "gemini-live-1",
+    "gemini-live-duplex-1",
+    "gemini-omni-1.1-flash",
+    "gemini-omni-1.2-flash",
+    "gemini-omni-flash-preview",
+    "gemini-pro-latest",
+    "gemini-robotics-er-2-preview",
+    "gemini-robotics-er-2-streaming-preview",
+    "gemini-transcribe-1",
+    "gemini-transcribe-live-1"
+  ],
+  "model_supported_methods": {
+    "gemini-2.5-flash-preview-tts": [
+      "countTokens",
+      "generateContent"
+    ],
+    "gemini-2.5-pro-preview-tts": [
+      "countTokens",
+      "generateContent",
+      "batchGenerateContent"
+    ],
+    "gemini-flash-latest": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-flash-lite-latest": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-pro-latest": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-2.5-pro": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-2.5-flash": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-2.5-flash-lite": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-2.5-flash-image": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-3-flash-preview": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-3.1-pro-preview": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-3.1-pro-preview-customtools": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-3.1-flash-lite-preview": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-3.1-flash-lite": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-3-pro-image-preview": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-3-pro-image": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "nano-banana-pro-preview": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-3.1-flash-image-preview": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-3.1-flash-image": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-3.1-flash-lite-image": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-nano-banana-2.1": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-nano-banana-3": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-3.5-flash": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-3.5-flash-lite": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-omni-flash-preview": [
+      "generateContent",
+      "countTokens"
+    ],
+    "gemini-omni-1.1-flash": [
+      "generateContent",
+      "countTokens"
+    ],
+    "gemini-omni-1.2-flash": [
+      "generateContent",
+      "countTokens"
+    ],
+    "gemini-3.6-flash": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-3.7-flash": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-3.8-flash": [
+      "generateContent",
+      "countTokens",
+      "createCachedContent",
+      "batchGenerateContent"
+    ],
+    "gemini-4-hydrogen": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-4-neon": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "lyria-3-pro-preview": [
+      "generateContent",
+      "countTokens"
+    ],
+    "gemini-3.1-flash-tts-preview": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-3.8-flash-tts": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-3.8-flash-lite-tts": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-2.5-flash-native-audio-latest": [
+      "countTokens",
+      "bidiGenerateContent"
+    ],
+    "gemini-2.5-flash-native-audio-preview-09-2025": [
+      "countTokens",
+      "bidiGenerateContent"
+    ],
+    "gemini-2.5-flash-native-audio-preview-12-2025": [
+      "countTokens",
+      "bidiGenerateContent"
+    ],
+    "gemini-3.1-flash-live-preview": [
+      "bidiGenerateContent"
+    ],
+    "gemini-decision-1": [
+      "createDecision"
+    ],
+    "gemini-decision-2": [
+      "createDecision"
+    ],
+    "gemini-helium": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ],
+    "gemini-4-helium": [
+      "generateContent",
+      "countTokens",
+      "batchGenerateContent"
+    ]
+  },
+  "video_export": {
+    "ffmpeg_available": true,
+    "ffmpeg_path": "/usr/bin/ffmpeg",
+    "ffmpeg_version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+    "pillow_version": "13.0.0",
+    "pillow_gif_supported": true,
+    "pillow_webp_supported": true,
+    "imageio_version": "2.38.2",
+    "imageio_ffmpeg_plugin_installed": false,
+    "recommended_format": "mp4",
+    "notes": "System ffmpeg binary supports libx264 (MP4) and libvpx-vp9 (WebM); Pillow supports GIF/WebP/PNG. imageio-ffmpeg is not installed, so call system ffmpeg directly for MP4/WebM."
+  },
+  "gh": {
+    "path": "/usr/bin/gh",
+    "authenticated": false,
+    "summary": "not authenticated (GITHUB_TOKEN invalid or missing scope)"
+  },
+  "gdocumentor": {
+    "available": true,
+    "path": "~/go/bin/gdocumentor",
+    "version": "gdocumentor version 1.2.1"
+  },
+  "helium_models": [
+    "gemini-4-helium",
+    "gemini-helium"
+  ]
+}

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing & linters
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets & credentials (NEVER commit API keys or OAuth tokens)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*.json
+*token*.json
+client_secret*.json
+
+# Temporary files, logs, and run checkpoints
+temp
+tmp/
+logs/
+checkpoints/
+replays/**/_*.json
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# In-progress Google Apps Script edition
+for_google_apps_script/
+images/gas_demo_othello.gif

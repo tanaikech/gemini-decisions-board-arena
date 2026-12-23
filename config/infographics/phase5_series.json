@@ -1,0 +1,21 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": "gemini-nano-banana-3",
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Ultra-clear modern editorial data visualization infographic on a crisp warm off-white background. Flat vector-inspired design with generous whitespace, rounded clean cards, crisp sans-serif typography, instant readability. Color palette: royal blue (d2), warm orange-amber (he4), light neutral gray (draw), soft teal badge (GIF), and charcoal text. Zero clutter, zero overlapping text, exact numbers and labels as written, no hex color codes printed anywhere on the image, no watermarks, no gibberish.",
+  "items": [
+    {
+      "id": "fig5c_d2_vs_helium_series_en",
+      "filename": "fig5c_d2_vs_helium_series_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a super-clear two-panel game-by-game breakdown card titled 'Full 8-Game Series: d2 (normal) vs. gemini-4-helium* (normal)'. Subtitle: 'Othello GIF: p1_ba · Chess GIF: p1_ab — Outcomes vary by color & truncation'. Arrange TWO equal white rounded panels side by side. LEFT PANEL (teal header pill: 'Othello — 2–2 Tie (Black won all 4!)'): show 4 spacious horizontal game-row cards: Row 1: 'p1_ab' | 'd2 (B) 42–22 he4 (W)' | blue pill 'd2 wins' | small gray '60m • 116 ret / 29 fb'. Row 2 (highlighted soft-orange border): 'p1_ba' + tiny teal pill 'GIF' | 'he4 (B) 58–6 d2 (W)' | orange pill 'he4 wins' | small gray '65m • 120 ret / 30 fb'. Row 3: 'p2_ab' | 'd2 (B) 42–22 he4 (W)' | blue pill 'd2 wins' | small gray '60m • 116 ret / 29 fb'. Row 4: 'p2_ba' | 'he4 (B) 58–6 d2 (W)' | orange pill 'he4 wins' | small gray '65m • 120 ret / 30 fb'. RIGHT PANEL (indigo header pill: 'Chess — d2 leads 3–0–1'): show 4 matching game-row cards: Row 1 (highlighted light-blue border): 'p1_ab' + tiny teal pill 'GIF' | 'd2 (W) vs he4 (B)' | blue pill 'd2 checkmate' | small gray '49 ply • 73 ret / 18 fb'. Row 2: 'p1_ba' | 'he4 (W) vs d2 (B)' | gray pill 'Draw (3-fold)' | small gray '53 ply • 77 ret / 18 fb'. Row 3: 'p2_ab' | 'd2 (W) vs he4 (B)' | blue pill 'd2 checkmate' | small gray '47 ply • 68 ret / 16 fb'. Row 4: 'p2_ba' | 'he4 (W) vs d2 (B)' | blue pill 'd2 checkmate' | small gray '46 ply • 72 ret / 18 fb'. Subtle gray bottom footnote: '*he4 ran with maxOutputTokens=512 (thinking-token truncation → legal[0] fallback). Both Othello ab/ba pairs repeated identically.'"
+    },
+    {
+      "id": "fig5c_d2_vs_helium_series_ja",
+      "filename": "fig5c_d2_vs_helium_series_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a super-clear two-panel game-by-game breakdown card in Japanese titled '全8試合の内訳：d2（normal）対 gemini-4-helium*（normal）'. Subtitle: 'オセロは p1_ba、チェスは p1_ab を GIF 収録：先手後手とトークン途切れで結果は変化'. Arrange TWO equal white rounded panels side by side. LEFT PANEL (teal header pill: 'オセロ — 2勝2敗（全4試合で先手・黒が勝利）'): show 4 spacious horizontal game-row cards: Row 1: 'p1_ab' | 'd2 (黒) 42–22 he4 (白)' | blue pill 'd2 勝' | small gray '60手 • 再試行116 / FB 29'. Row 2 (highlighted soft-orange border): 'p1_ba' + tiny teal pill 'GIF' | 'he4 (黒) 58–6 d2 (白)' | orange pill 'he4 勝' | small gray '65手 • 再試行120 / FB 30'. Row 3: 'p2_ab' | 'd2 (黒) 42–22 he4 (白)' | blue pill 'd2 勝' | small gray '60手 • 再試行116 / FB 29'. Row 4: 'p2_ba' | 'he4 (黒) 58–6 d2 (白)' | orange pill 'he4 勝' | small gray '65手 • 再試行120 / FB 30'. RIGHT PANEL (indigo header pill: 'チェス — d2 が 3勝0敗1分'): show 4 matching game-row cards: Row 1 (highlighted light-blue border): 'p1_ab' + tiny teal pill 'GIF' | 'd2 (白) 対 he4 (黒)' | blue pill 'd2 チェックメイト' | small gray '49プライ • 再試行73 / FB 18'. Row 2: 'p1_ba' | 'he4 (白) 対 d2 (黒)' | gray pill '引分（3回同局面）' | small gray '53プライ • 再試行77 / FB 18'. Row 3: 'p2_ab' | 'd2 (白) 対 he4 (黒)' | blue pill 'd2 チェックメイト' | small gray '47プライ • 再試行68 / FB 16'. Row 4: 'p2_ba' | 'he4 (白) 対 d2 (黒)' | blue pill 'd2 チェックメイト' | small gray '46プライ • 再試行72 / FB 18'. Subtle gray bottom footnote: '※he4 は maxOutputTokens=512（思考ONによる途中切断→legal[0] フォールバック）。オセロの ab / ba は各2回同一棋譜。'"
+    }
+  ]
+}

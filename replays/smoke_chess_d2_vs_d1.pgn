@@ -1,0 +1,14 @@
+[Event "Gemini Decisions API Benchmark"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "gemini-decision-2(normal)"]
+[Black "gemini-decision-1(normal)"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 exd4 7. Bd5 Be7 8.
+Qxd4 O-O 9. Nc3 Nc4 10. Bxc4 c5 11. Qd5 d6 12. Bf4 Be6 13. Qd3 Bxc4 14. Qxc4 d5
+15. Qd3 d4 16. Ne4 f5 17. Qc4+ Qd5 18. Qxd5+ Rf7 19. Neg5 Bxg5 20. Bxg5 Rf8 21.
+Qxc5 d3 22. cxd3 Rf6 23. Qc7 R8f7 24. Qc8+ Rf8 25. Qc7 R8f7 26. Qc8+ Rf8
+1/2-1/2

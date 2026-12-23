@@ -1,0 +1,12 @@
+[Event "Gemini Decisions API Benchmark"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "gemini-4-helium(normal)"]
+[Black "gemini-4-hydrogen(normal)"]
+[Result "1/2-1/2"]
+[Termination "threefold_repetition"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. a3
+O-O 9. Ra2 a5 10. Ra1 a4 11. Ra2 axb3 12. Ra1 Rxa3 13. Ra2 Rxa2 14. Na3 Ra1 15.
+Nb1 Ra2 16. Na3 Ra1 17. Nb1 1/2-1/2

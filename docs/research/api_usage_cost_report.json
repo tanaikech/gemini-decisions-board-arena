@@ -1,0 +1,837 @@
+{
+  "generated_at": "2026-12-19T06:45:12Z",
+  "security_note": "GEMINI_API_KEY value is never logged, printed, or stored anywhere.",
+  "metadata_probes": {
+    "endpoint": "GET /v1beta/models",
+    "count": 2,
+    "cost_usd": 0.0
+  },
+  "smoke_tests": {
+    "files": [
+      "replays/smoke_othello_d2_vs_d1.json",
+      "replays/smoke_chess_d2_vs_d1.json"
+    ],
+    "by_model": {
+      "gemini-decision-2": {
+        "requests": 56,
+        "retries": 0,
+        "input_tokens": 42081,
+        "output_tokens": 0,
+        "total_tokens": 42081
+      },
+      "gemini-decision-1": {
+        "requests": 47,
+        "retries": 0,
+        "input_tokens": 24625,
+        "output_tokens": 0,
+        "total_tokens": 24625
+      }
+    }
+  },
+  "dev_single_move_probes": [
+    {
+      "label": "othello_d2_probe",
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "requests": 1,
+      "retries": 0,
+      "input_tokens": 259,
+      "output_tokens": 0,
+      "total_tokens": 259
+    },
+    {
+      "label": "othello_f38_probe",
+      "model_id": "gemini-3.8-flash",
+      "difficulty": "normal",
+      "requests": 1,
+      "retries": 0,
+      "input_tokens": 190,
+      "output_tokens": 183,
+      "total_tokens": 373
+    },
+    {
+      "label": "othello_h4_probe",
+      "model_id": "gemini-4-hydrogen",
+      "difficulty": "normal",
+      "requests": 1,
+      "retries": 0,
+      "input_tokens": 288,
+      "output_tokens": 135,
+      "total_tokens": 423
+    },
+    {
+      "label": "othello_d2_hard_probe",
+      "model_id": "gemini-decision-2",
+      "difficulty": "hard",
+      "requests": 2,
+      "retries": 0,
+      "input_tokens": 3706,
+      "output_tokens": 0,
+      "total_tokens": 3706
+    },
+    {
+      "label": "othello_he4_probe",
+      "model_id": "gemini-4-helium",
+      "difficulty": "normal",
+      "requests": 1,
+      "retries": 0,
+      "input_tokens": 288,
+      "output_tokens": 111,
+      "total_tokens": 399
+    },
+    {
+      "label": "othello_helium_alias_probe",
+      "model_id": "gemini-helium",
+      "difficulty": "normal",
+      "requests": 1,
+      "retries": 0,
+      "input_tokens": 288,
+      "output_tokens": 166,
+      "total_tokens": 454
+    },
+    {
+      "label": "othello_ne4_probe",
+      "model_id": "gemini-4-neon",
+      "difficulty": "normal",
+      "requests": 1,
+      "retries": 0,
+      "input_tokens": 288,
+      "output_tokens": 182,
+      "total_tokens": 470
+    }
+  ],
+  "warmup_calls": [
+    {
+      "model_id": "gemini-decision-2",
+      "difficulty": "normal",
+      "move": "D3",
+      "latency_ms": 243.83,
+      "input_tokens": 259,
+      "output_tokens": 0,
+      "fallback_used": false,
+      "error": null
+    },
+    {
+      "model_id": "gemini-decision-1",
+      "difficulty": "normal",
+      "move": "F5",
+      "latency_ms": 394.24,
+      "input_tokens": 277,
+      "output_tokens": 0,
+      "fallback_used": false,
+      "error": null
+    },
+    {
+      "model_id": "gemini-3.8-flash",
+      "difficulty": "normal",
+      "move": "C4",
+      "latency_ms": 3304.08,
+      "input_tokens": 190,
+      "output_tokens": 222,
+      "fallback_used": false,
+      "error": null
+    },
+    {
+      "model_id": "gemini-4-hydrogen",
+      "difficulty": "normal",
+      "move": "D3",
+      "latency_ms": 1787.83,
+      "input_tokens": 288,
+      "output_tokens": 186,
+      "fallback_used": false,
+      "error": null
+    }
+  ],
+  "benchmark_60_games": {
+    "total_games": 60,
+    "total_api_requests": 3402,
+    "total_input_tokens": 5684187,
+    "total_output_tokens": 2062340,
+    "total_estimated_cost_usd": 21.779862,
+    "by_model": {
+      "gemini-decision-2": {
+        "moves": 1613,
+        "retries": 0,
+        "fallbacks": 0,
+        "input_tokens": 1867792,
+        "output_tokens": 0,
+        "total_tokens": 1867792
+      },
+      "gemini-decision-1": {
+        "moves": 450,
+        "retries": 0,
+        "fallbacks": 0,
+        "input_tokens": 2082152,
+        "output_tokens": 0,
+        "total_tokens": 2082152
+      },
+      "gemini-3.8-flash": {
+        "moves": 249,
+        "retries": 20,
+        "fallbacks": 0,
+        "input_tokens": 91393,
+        "output_tokens": 120926,
+        "total_tokens": 212319
+      },
+      "gemini-4-hydrogen": {
+        "moves": 436,
+        "retries": 1436,
+        "fallbacks": 348,
+        "input_tokens": 655050,
+        "output_tokens": 759720,
+        "total_tokens": 1414770
+      },
+      "gemini-4-helium": {
+        "moves": 404,
+        "retries": 1419,
+        "fallbacks": 350,
+        "input_tokens": 614860,
+        "output_tokens": 744553,
+        "total_tokens": 1359413
+      },
+      "gemini-4-neon": {
+        "moves": 250,
+        "retries": 819,
+        "fallbacks": 196,
+        "input_tokens": 372940,
+        "output_tokens": 437141,
+        "total_tokens": 810081
+      }
+    },
+    "by_game_and_model": {
+      "othello|gemini-decision-2": {
+        "moves": 857,
+        "retries": 0,
+        "fallbacks": 0,
+        "input_tokens": 1131068,
+        "output_tokens": 0,
+        "total_tokens": 1131068
+      },
+      "othello|gemini-decision-1": {
+        "moves": 202,
+        "retries": 0,
+        "fallbacks": 0,
+        "input_tokens": 752879,
+        "output_tokens": 0,
+        "total_tokens": 752879
+      },
+      "othello|gemini-3.8-flash": {
+        "moves": 115,
+        "retries": 4,
+        "fallbacks": 0,
+        "input_tokens": 24670,
+        "output_tokens": 58715,
+        "total_tokens": 83385
+      },
+      "othello|gemini-4-hydrogen": {
+        "moves": 226,
+        "retries": 863,
+        "fallbacks": 212,
+        "input_tokens": 284535,
+        "output_tokens": 445982,
+        "total_tokens": 730517
+      },
+      "othello|gemini-4-helium": {
+        "moves": 226,
+        "retries": 888,
+        "fallbacks": 222,
+        "input_tokens": 289892,
+        "output_tokens": 455998,
+        "total_tokens": 745890
+      },
+      "othello|gemini-4-neon": {
+        "moves": 117,
+        "retries": 454,
+        "fallbacks": 113,
+        "input_tokens": 149491,
+        "output_tokens": 233740,
+        "total_tokens": 383231
+      },
+      "chess|gemini-decision-2": {
+        "moves": 756,
+        "retries": 0,
+        "fallbacks": 0,
+        "input_tokens": 736724,
+        "output_tokens": 0,
+        "total_tokens": 736724
+      },
+      "chess|gemini-decision-1": {
+        "moves": 248,
+        "retries": 0,
+        "fallbacks": 0,
+        "input_tokens": 1329273,
+        "output_tokens": 0,
+        "total_tokens": 1329273
+      },
+      "chess|gemini-3.8-flash": {
+        "moves": 134,
+        "retries": 16,
+        "fallbacks": 0,
+        "input_tokens": 66723,
+        "output_tokens": 62211,
+        "total_tokens": 128934
+      },
+      "chess|gemini-4-hydrogen": {
+        "moves": 210,
+        "retries": 573,
+        "fallbacks": 136,
+        "input_tokens": 370515,
+        "output_tokens": 313738,
+        "total_tokens": 684253
+      },
+      "chess|gemini-4-helium": {
+        "moves": 178,
+        "retries": 531,
+        "fallbacks": 128,
+        "input_tokens": 324968,
+        "output_tokens": 288555,
+        "total_tokens": 613523
+      },
+      "chess|gemini-4-neon": {
+        "moves": 133,
+        "retries": 365,
+        "fallbacks": 83,
+        "input_tokens": 223449,
+        "output_tokens": 203401,
+        "total_tokens": 426850
+      }
+    },
+    "partial_cancelled_run_note": "task-86 was cancelled ~50s into chs_d2n_vs_f38n_p1_ab to avoid duplicating task-201; those ~10 unpersisted calls are not in replay JSONs."
+  },
+  "nano_banana_3_infographics": {
+    "model_id": "gemini-nano-banana-3",
+    "endpoint": "generateContent",
+    "total_calls": 55,
+    "captured_usage_calls": 46,
+    "captured_usage_totals": {
+      "prompt_tokens": 31987,
+      "image_candidate_tokens": 51520,
+      "thoughts_tokens": 108233,
+      "total_tokens": 191740
+    },
+    "breakdown": {
+      "phase1_smoke_test": {
+        "calls": 1,
+        "file": "smoke_architecture_en.png",
+        "usage_metadata": "not captured prior to script update"
+      },
+      "phase2_non_data_initial": {
+        "calls": 6,
+        "files": "fig1-fig3 (EN/JA)",
+        "usage_metadata": "not captured prior to script update"
+      },
+      "phase2_regeneration": {
+        "calls": 2,
+        "files": "fig1_hero_en/ja.png (updated for 36 games + gemini-4-helium)",
+        "usage_metadata": "not captured prior to script update"
+      },
+      "phase2_data_driven": {
+        "calls": 6,
+        "files": "fig4-fig6 (EN/JA)",
+        "service_tier": "standard",
+        "prompt_tokens": 3550,
+        "image_candidate_tokens": 6720,
+        "thoughts_tokens": 14056,
+        "total_tokens": 24326,
+        "per_image": {
+          "fig4_en": {
+            "prompt": 634,
+            "candidates": 1120,
+            "thoughts": 3008,
+            "total": 4762
+          },
+          "fig4_ja": {
+            "prompt": 625,
+            "candidates": 1120,
+            "thoughts": 2199,
+            "total": 3944
+          },
+          "fig5_en": {
+            "prompt": 503,
+            "candidates": 1120,
+            "thoughts": 2055,
+            "total": 3678
+          },
+          "fig5_ja": {
+            "prompt": 516,
+            "candidates": 1120,
+            "thoughts": 2220,
+            "total": 3856
+          },
+          "fig6_en": {
+            "prompt": 625,
+            "candidates": 1120,
+            "thoughts": 2318,
+            "total": 4063
+          },
+          "fig6_ja": {
+            "prompt": 647,
+            "candidates": 1120,
+            "thoughts": 2256,
+            "total": 4023
+          }
+        }
+      },
+      "phase3_regeneration": {
+        "calls": 5,
+        "files": "fig4_en/ja, fig5_ja, fig6_en/ja",
+        "service_tier": "standard",
+        "prompt_tokens": 3234,
+        "image_candidate_tokens": 5600,
+        "thoughts_tokens": 11449,
+        "total_tokens": 20283,
+        "per_image": {
+          "fig4_results_en": {
+            "prompt": 701,
+            "candidates": 1120,
+            "thoughts": 2428,
+            "total": 4249
+          },
+          "fig4_results_ja": {
+            "prompt": 653,
+            "candidates": 1120,
+            "thoughts": 1279,
+            "total": 3052
+          },
+          "fig5_findings_ja": {
+            "prompt": 553,
+            "candidates": 1120,
+            "thoughts": 3814,
+            "total": 5487
+          },
+          "fig6_matrix_en": {
+            "prompt": 656,
+            "candidates": 1120,
+            "thoughts": 2719,
+            "total": 4495
+          },
+          "fig6_matrix_ja": {
+            "prompt": 671,
+            "candidates": 1120,
+            "thoughts": 1209,
+            "total": 3000
+          }
+        }
+      },
+      "phase4_visual_upgrade": {
+        "calls": 6,
+        "files": "fig1_hero_en/ja, fig4_results_en/ja, fig6_latency_en/ja",
+        "service_tier": "standard",
+        "prompt_tokens": 4153,
+        "image_candidate_tokens": 6720,
+        "thoughts_tokens": 13068,
+        "total_tokens": 23941,
+        "per_image": {
+          "fig1_hero_en": {
+            "prompt": 430,
+            "candidates": 1120,
+            "thoughts": 2204,
+            "total": 3754
+          },
+          "fig1_hero_ja": {
+            "prompt": 453,
+            "candidates": 1120,
+            "thoughts": 1508,
+            "total": 3081
+          },
+          "fig4_results_en": {
+            "prompt": 718,
+            "candidates": 1120,
+            "thoughts": 3067,
+            "total": 4905
+          },
+          "fig4_results_ja": {
+            "prompt": 727,
+            "candidates": 1120,
+            "thoughts": 2190,
+            "total": 4037
+          },
+          "fig6_latency_en": {
+            "prompt": 899,
+            "candidates": 1120,
+            "thoughts": 2874,
+            "total": 4893
+          },
+          "fig6_latency_ja": {
+            "prompt": 926,
+            "candidates": 1120,
+            "thoughts": 1225,
+            "total": 3271
+          }
+        }
+      },
+      "phase4_fig1_strict_separation_regen": {
+        "calls": 2,
+        "files": "fig1_hero_en.png, fig1_hero_ja.png (strict Othello/Chess board separation)",
+        "service_tier": "standard",
+        "prompt_tokens": 1085,
+        "image_candidate_tokens": 2240,
+        "thoughts_tokens": 4273,
+        "total_tokens": 7598,
+        "per_image": {
+          "fig1_hero_en": {
+            "prompt": 531,
+            "candidates": 1120,
+            "thoughts": 1757,
+            "total": 3408
+          },
+          "fig1_hero_ja": {
+            "prompt": 554,
+            "candidates": 1120,
+            "thoughts": 2516,
+            "total": 4190
+          }
+        }
+      },
+      "phase4_fig1_parallel_arenas_regen": {
+        "calls": 2,
+        "files": "fig1_hero_en.png, fig1_hero_ja.png (two parallel benchmark arenas, no Othello vs Chess)",
+        "service_tier": "standard",
+        "prompt_tokens": 1003,
+        "image_candidate_tokens": 2240,
+        "thoughts_tokens": 3687,
+        "total_tokens": 6930,
+        "per_image": {
+          "fig1_hero_en": {
+            "prompt": 491,
+            "candidates": 1120,
+            "thoughts": 2392,
+            "total": 4003
+          },
+          "fig1_hero_ja": {
+            "prompt": 512,
+            "candidates": 1120,
+            "thoughts": 1295,
+            "total": 2927
+          }
+        }
+      },
+      "phase5_fig3b_workflow": {
+        "calls": 3,
+        "files": "fig3b_decisions_workflow_en/ja.png (incl. 1 EN regen)",
+        "service_tier": "standard",
+        "prompt_tokens": 1671,
+        "image_candidate_tokens": 3360,
+        "thoughts_tokens": 7612,
+        "total_tokens": 12643
+      },
+      "phase5_final_60g_figs": {
+        "calls": 6,
+        "files": "fig4_results_en/ja.png, fig6_latency_en/ja.png, fig7_positioning_en/ja.png",
+        "service_tier": "standard",
+        "prompt_tokens": 5217,
+        "image_candidate_tokens": 6720,
+        "thoughts_tokens": 11326,
+        "total_tokens": 23263,
+        "per_image": {
+          "fig4_results_en": {
+            "prompt": 811,
+            "candidates": 1120,
+            "thoughts": 2837,
+            "total": 4768
+          },
+          "fig4_results_ja": {
+            "prompt": 823,
+            "candidates": 1120,
+            "thoughts": 1270,
+            "total": 3213
+          },
+          "fig6_latency_en": {
+            "prompt": 976,
+            "candidates": 1120,
+            "thoughts": 1474,
+            "total": 3570
+          },
+          "fig6_latency_ja": {
+            "prompt": 995,
+            "candidates": 1120,
+            "thoughts": 1376,
+            "total": 3491
+          },
+          "fig7_positioning_en": {
+            "prompt": 798,
+            "candidates": 1120,
+            "thoughts": 3273,
+            "total": 5191
+          },
+          "fig7_positioning_ja": {
+            "prompt": 814,
+            "candidates": 1120,
+            "thoughts": 1096,
+            "total": 3030
+          }
+        }
+      },
+      "phase5_visual_polish": {
+        "calls": 6,
+        "files": "fig1_hero_en/ja, fig5_findings_en/ja, fig4_results_ja, fig6_latency_ja",
+        "service_tier": "standard",
+        "prompt_tokens": 4001,
+        "image_candidate_tokens": 6720,
+        "thoughts_tokens": 11092,
+        "total_tokens": 21813,
+        "per_image": {
+          "fig1_hero_en": {
+            "prompt": 491,
+            "candidates": 1120,
+            "thoughts": 2035,
+            "total": 3646
+          },
+          "fig1_hero_ja": {
+            "prompt": 512,
+            "candidates": 1120,
+            "thoughts": 1597,
+            "total": 3229
+          },
+          "fig5_findings_en": {
+            "prompt": 559,
+            "candidates": 1120,
+            "thoughts": 2226,
+            "total": 3905
+          },
+          "fig5_findings_ja": {
+            "prompt": 569,
+            "candidates": 1120,
+            "thoughts": 2371,
+            "total": 4060
+          },
+          "fig4_results_ja": {
+            "prompt": 850,
+            "candidates": 1120,
+            "thoughts": 1244,
+            "total": 3214
+          },
+          "fig6_latency_ja": {
+            "prompt": 1020,
+            "candidates": 1120,
+            "thoughts": 1619,
+            "total": 3759
+          }
+        }
+      },
+      "phase5_fig5c_d2_vs_helium_series": {
+        "calls": 2,
+        "files": "fig5c_d2_vs_helium_series_en.png, fig5c_d2_vs_helium_series_ja.png",
+        "service_tier": "standard",
+        "prompt_tokens": 1500,
+        "image_candidate_tokens": 2240,
+        "thoughts_tokens": 5465,
+        "total_tokens": 9205,
+        "per_image": {
+          "fig5c_en": {
+            "prompt": 732,
+            "candidates": 1120,
+            "thoughts": 2857,
+            "total": 4709
+          },
+          "fig5c_ja": {
+            "prompt": 768,
+            "candidates": 1120,
+            "thoughts": 2608,
+            "total": 4496
+          }
+        }
+      },
+      "phase5_fig6b_game_cost": {
+        "calls": 4,
+        "files": "fig6b_game_cost_en.png, fig6b_game_cost_ja.png (incl. 2 v1->v2 4-decade log-axis regens)",
+        "service_tier": "standard",
+        "prompt_tokens": 4154,
+        "image_candidate_tokens": 4480,
+        "thoughts_tokens": 15704,
+        "total_tokens": 24338,
+        "per_image": {
+          "fig6b_en_v1": {
+            "prompt": 911,
+            "candidates": 1120,
+            "thoughts": 2124,
+            "total": 4155
+          },
+          "fig6b_ja_v1": {
+            "prompt": 958,
+            "candidates": 1120,
+            "thoughts": 3088,
+            "total": 5166
+          },
+          "fig6b_en_final": {
+            "prompt": 1119,
+            "candidates": 1120,
+            "thoughts": 1525,
+            "total": 3764
+          },
+          "fig6b_ja_final": {
+            "prompt": 1166,
+            "candidates": 1120,
+            "thoughts": 8967,
+            "total": 11253
+          }
+        }
+      },
+      "phase5_fig8_six_discoveries": {
+        "calls": 2,
+        "files": "fig8_six_discoveries_en.png, fig8_six_discoveries_ja.png",
+        "service_tier": "standard",
+        "prompt_tokens": 1288,
+        "image_candidate_tokens": 2240,
+        "thoughts_tokens": 5744,
+        "total_tokens": 9272,
+        "per_image": {
+          "fig8_en": {
+            "prompt": 619,
+            "candidates": 1120,
+            "thoughts": 3467,
+            "total": 5206
+          },
+          "fig8_ja": {
+            "prompt": 669,
+            "candidates": 1120,
+            "thoughts": 2277,
+            "total": 4066
+          }
+        }
+      },
+      "phase5_fig3c_gen_workflow": {
+        "calls": 2,
+        "files": "fig3c_gen_workflow_en.png, fig3c_gen_workflow_ja.png",
+        "service_tier": "standard",
+        "prompt_tokens": 1131,
+        "image_candidate_tokens": 2240,
+        "thoughts_tokens": 4757,
+        "total_tokens": 8128,
+        "per_image": {
+          "fig3c_en": {
+            "prompt": 544,
+            "candidates": 1120,
+            "thoughts": 1959,
+            "total": 3623
+          },
+          "fig3c_ja": {
+            "prompt": 587,
+            "candidates": 1120,
+            "thoughts": 2798,
+            "total": 4505
+          }
+        }
+      }
+    },
+    "pricing_note": "unverified / TBD — final exact call count (55) and captured last-46-call tokens reported so user can verify against live Google AI billing."
+  },
+  "grand_total_recorded_by_model": {
+    "gemini-3.8-flash": {
+      "http_calls_est": 271,
+      "move_decisions": 251,
+      "retries": 20,
+      "input_tokens": 91773,
+      "output_tokens": 121331,
+      "total_tokens": 213104,
+      "est_cost_usd": 0.523821,
+      "pricing_note": "Intro pricing per metrics_design.md (std $1.50/$7.50)"
+    },
+    "gemini-4-helium": {
+      "http_calls_est": 1824,
+      "move_decisions": 405,
+      "retries": 1419,
+      "input_tokens": 615148,
+      "output_tokens": 744664,
+      "total_tokens": 1359812,
+      "est_cost_usd": 6.507702,
+      "pricing_note": "UNVERIFIED placeholder ($1.50/$7.50 per 1M) — recompute from official pricing"
+    },
+    "gemini-4-hydrogen": {
+      "http_calls_est": 1874,
+      "move_decisions": 438,
+      "retries": 1436,
+      "input_tokens": 655626,
+      "output_tokens": 760041,
+      "total_tokens": 1415667,
+      "est_cost_usd": 6.683746,
+      "pricing_note": "Standard paid tier per metrics_design.md"
+    },
+    "gemini-4-neon": {
+      "http_calls_est": 1070,
+      "move_decisions": 251,
+      "retries": 819,
+      "input_tokens": 373228,
+      "output_tokens": 437323,
+      "total_tokens": 810551,
+      "est_cost_usd": 7.679529,
+      "pricing_note": "Standard paid tier per metrics_design.md"
+    },
+    "gemini-decision-1": {
+      "http_calls_est": 498,
+      "move_decisions": 498,
+      "retries": 0,
+      "input_tokens": 2107054,
+      "output_tokens": 0,
+      "total_tokens": 2107054,
+      "est_cost_usd": 0.210705,
+      "pricing_note": "Gemini Decisions API paid tier"
+    },
+    "gemini-decision-2": {
+      "http_calls_est": 1673,
+      "move_decisions": 1672,
+      "retries": 0,
+      "input_tokens": 1914097,
+      "output_tokens": 0,
+      "total_tokens": 1914097,
+      "est_cost_usd": 0.19141,
+      "pricing_note": "Gemini Decisions API paid tier"
+    },
+    "gemini-helium": {
+      "http_calls_est": 1,
+      "move_decisions": 1,
+      "retries": 0,
+      "input_tokens": 288,
+      "output_tokens": 166,
+      "total_tokens": 454,
+      "est_cost_usd": null,
+      "pricing_note": "unverified / TBD (alias of gemini-4-helium)"
+    }
+  },
+  "grand_total_est_usd_excl_nano_banana": 21.796914,
+  "fx_reference": {
+    "usd_to_jpy": 161.49,
+    "as_of": "2026-12-18 close",
+    "grand_total_jpy_approx": 3520
+  },
+  "phase6_hard_round_robin": {
+    "date": "2026-12-20",
+    "fx_jpy_per_usd": 160.0,
+    "pre_flight_probe": {
+      "file": "docs/research/hard_rr_probe.json",
+      "calls": 6,
+      "input_tokens": 8166,
+      "output_tokens": 874,
+      "estimated_cost_usd": 0.010318
+    },
+    "option1_midgame_probe": {
+      "file": "docs/research/hard_rr_opt1_probe.json",
+      "calls": 4,
+      "input_tokens": 1078,
+      "output_tokens": 3333,
+      "estimated_cost_usd": 0.034019
+    },
+    "paused_uncapped_hard_4096": {
+      "dir": "replays/hard_rr/",
+      "games": 11,
+      "input_tokens": 2462740,
+      "output_tokens": 1863110,
+      "retries": 385,
+      "fallbacks": 90,
+      "estimated_cost_usd": 14.776872
+    },
+    "option1_clean_hard_rr": {
+      "dir": "replays/hard_rr_opt1/",
+      "summary": "docs/research/hard_rr_opt1_summary.json",
+      "games": 60,
+      "api_moves": 3819,
+      "input_tokens": 9288980,
+      "output_tokens": 2312539,
+      "retries": 1,
+      "fallbacks": 0,
+      "estimated_cost_usd": 24.015857
+    }
+  },
+  "grand_total_all_phases_excl_nano_banana_usd": 60.634,
+  "grand_total_all_phases_excl_nano_banana_jpy_at_160": 9701
+}

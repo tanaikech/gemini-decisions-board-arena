@@ -1,0 +1,19 @@
+[Event "Gemini Decisions API Benchmark"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "gemini-4-helium(hard)"]
+[Black "gemini-3.8-flash(hard)"]
+[Result "1-0"]
+[Termination "max_ply_material_advantage"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be6 8. f3
+Nbd7 9. Qd2 b5 10. O-O-O Be7 11. g4 Nb6 12. g5 Nfd7 13. h4 Nc4 14. Qf2 Nxe3 15.
+Qxe3 Rc8 16. Kb1 Nb6 17. f4 exf4 18. Qxf4 O-O 19. Nd5 Nxd5 20. exd5 Bd7 21. Bd3
+f5 22. Nd4 g6 23. h5 Bxg5 24. Qxd6 Be7 25. Qg3 f4 26. Qg2 g5 27. Ne6 Bxe6 28.
+dxe6 f3 29. Qg4 Rf4 30. Bxh7+ Kxh7 31. Rxd8 Rxg4 32. Rxc8 f2 33. Rf1 Rg1 34.
+Kc1 Rxf1+ 35. Kd2 Rd1+ 36. Kxd1 f1=Q+ 37. Kd2 Qf2+ 38. Kd3 Qf3+ 39. Kd2 g4 40.
+Re8 Bg5+ 41. Ke1 g3 42. Rf8 Qxf8 43. Ke2 g2 44. Kd3 g1=Q 45. Ke4 Qe3+ 46. Kd5
+Qf5+ 47. Kd6 Qd5+ 48. Kxd5 Qd4+ 49. Kxd4 Be7 50. Kd5 Kh6 51. Kc6 Kg5 52. Kd7
+Bf8 53. e7 Bxe7 54. Kxe7 Kxh5 55. Kd6 Kg4 56. Kc5 Kf4 57. Kb6 Ke3 58. Kxa6 Kd2
+59. Kxb5 Kxc2 60. b4 Kc3 1-0

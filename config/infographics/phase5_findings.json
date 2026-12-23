@@ -1,0 +1,21 @@
+{
+  "output_dir": "article/images",
+  "default_model_id": "gemini-nano-banana-3",
+  "response_modalities": ["IMAGE"],
+  "aspect_ratio": "16:9",
+  "style_prefix": "Clean modern editorial technical data infographic on a crisp warm off-white background. Flat vector-inspired design with generous whitespace, rounded subtle bordered cards, crisp sans-serif typography, slate blue, muted teal, soft indigo, warm amber, and charcoal accents. High legibility, accurate numbers exactly as written, balanced alignment, zero clutter, zero overlapping text, no hex color codes printed anywhere on the image, no watermarks, no gibberish.",
+  "items": [
+    {
+      "id": "fig5_findings_en",
+      "filename": "fig5_findings_en.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean 3-column key findings dashboard titled 'Three Key Findings From 60 Benchmark Games'. Subtitle: 'Authentic Empirical Takeaways (15 Matchups, 3,402 Decisions) — Model vs. Harness Config'. Arrange 3 equal-width rounded cards side by side with generous spacing. CARD 1 (soft teal top accent) badge 'FINDING 1' title 'Search Beats Generation': large crisp stat '8–0' with subtitle 'd2:normal vs d1:normal • d1:hard 7–0–1 vs d2:easy'. Three clean short bullets: 'Same tier: v2 swept v1 (4–0 / 4–0)', 'Cross tier: d1:hard beat d2:easy (7–0–1)', '0 retries, 0 fallbacks, 0 output tokens'. CARD 2 (soft slate-blue top accent) badge 'FINDING 2' title 'Strength vs. Speed Tradeoff': large crisp stat '~22×' with subtitle 'Slower Mean Latency (3.8-flash vs d2:normal)'. Three clean short bullets: '3.8-flash swept d2:normal 8–0 (20 retries)', 'Othello: 5.08 s vs 0.22 s (23.6×)', 'Chess: 5.62 s vs 0.26 s (21.6×)'. CARD 3 (soft amber top accent) badge 'FINDING 3' title 'Config Truncation Effect': large crisp stat '512 tok' with subtitle 'Harness Output Cap (Thinking On)'. Three clean short bullets: '4-hydrogen*: 1,436 retries / 348 fallbacks', '4-helium*: 1,419 retries / 350 fallbacks', '4-neon*: 819 retries / 196 fallbacks'. Bottom gray note: 'Note: Finding 3 reflects our locked harness config choice (maxOutputTokens=512), not a Gemini API specification limit. (Do NOT print any percentage signs.)'"
+    },
+    {
+      "id": "fig5_findings_ja",
+      "filename": "fig5_findings_ja.png",
+      "aspect_ratio": "16:9",
+      "prompt": "Create a clean 3-column key findings dashboard in Japanese titled '全60試合から見えた3つの主な知見'. Subtitle: '全15カード・3,402手の実測結果：モデル特性とハーネス設定を切り分け'. Arrange 3 equal-width rounded cards side by side with generous spacing. CARD 1 (soft teal top accent) badge '知見 1' title '探索戦略が世代差を上回る': large crisp stat '8–0' with subtitle 'd2:normal対d1:normal • d1:hard 7–0–1 対 d2:easy'. Three clean short bullets: '同難易度では v2 が v1 に 8–0', '異難易度では d1:hard が d2:easy に 7–0–1', 'リトライ0 • フォールバック0 • 出力0トークン'. CARD 2 (soft slate-blue top accent) badge '知見 2' title '強さと速度のトレードオフ': large crisp stat '約22×' with subtitle '平均遅延比（3.8-flash 対 d2:normal）'. Three clean short bullets: '3.8-flash が d2:normal に 8–0（再試行20）', 'オセロ平均: 5.08秒 vs 0.22秒（23.6×）', 'チェス平均: 5.62秒 vs 0.26秒（21.6×）'. CARD 3 (soft amber top accent) badge '知見 3' title '上限512トークンの影響': large crisp stat '512 tok' with subtitle '思考ON時の設定上限'. Three clean short bullets: '4-hydrogen*: 再試行1,436 / FB 348', '4-helium*: 再試行1,419 / FB 350', '4-neon*: 再試行819 / FB 196'. Bottom gray note: '※知見3はAPI仕様上限ではなく、固定ハーネス設定（maxOutputTokens=512）による途中切断の影響。'"
+    }
+  ]
+}

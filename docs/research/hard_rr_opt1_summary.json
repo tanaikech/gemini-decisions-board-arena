@@ -1,0 +1,1853 @@
+{
+  "schema_version": "1.0.0",
+  "scenario": "Option 1 \u2014 6-model full round-robin (all hard, thinkingBudget=1024, maxOutputTokens=4096)",
+  "generated_at": "2026-12-20T05:17:24Z",
+  "fx_jpy_per_usd": 160.0,
+  "budget_cap_usd": 45.0,
+  "roster": [
+    "gemini-decision-2",
+    "gemini-decision-1",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
+    "gemini-4-helium",
+    "gemini-4-neon"
+  ],
+  "total_games": 60,
+  "total_api_moves": 3819,
+  "total_input_tokens": 9288980,
+  "total_output_tokens": 2312539,
+  "total_retries": 1,
+  "total_fallbacks": 0,
+  "total_estimated_cost_usd": 24.015857,
+  "total_estimated_cost_jpy": 3842.5,
+  "pricing_per_1m_tokens_usd": {
+    "gemini-decision-2": {
+      "input": 0.1,
+      "output": 0.0,
+      "note": "Gemini Decisions API paid tier"
+    },
+    "gemini-decision-1": {
+      "input": 0.1,
+      "output": 0.0,
+      "note": "Gemini Decisions API paid tier"
+    },
+    "gemini-3.8-flash": {
+      "input": 0.75,
+      "output": 3.75,
+      "note": "Intro pricing (std $1.50/$7.50)"
+    },
+    "gemini-4-hydrogen": {
+      "input": 1.5,
+      "output": 7.5,
+      "note": "Standard paid tier"
+    },
+    "gemini-4-helium": {
+      "input": 1.5,
+      "output": 7.5,
+      "note": "UNVERIFIED placeholder \u2014 verify official pricing"
+    },
+    "gemini-4-neon": {
+      "input": 3.0,
+      "output": 15.0,
+      "note": "Standard paid tier"
+    }
+  },
+  "config_and_prompts": {
+    "decisions_api_hard": {
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/decisions",
+      "difficulty": "hard",
+      "mode": "2ply_beam_score",
+      "max_choice_options": 255,
+      "beam_size": 6,
+      "opp_replies_per_candidate": 6,
+      "max_leaf_questions_per_request": 1000,
+      "step1_choice_instructions_template": "You are a strong {game_label} player playing as {turn_str.upper()}. Choose the single strongest legal move from the options.",
+      "step2_score_instructions_template": "How good is position [{key}] for {me_str}?",
+      "step2_score_rubric": [
+        "Losing position for the side to move (decisive disadvantage)",
+        "Clear disadvantage for the side to move",
+        "Slightly worse position for the side to move",
+        "Balanced / roughly equal position",
+        "Slightly better position for the side to move",
+        "Clear advantage for the side to move",
+        "Winning position for the side to move (decisive advantage)"
+      ],
+      "output_tokens": 0
+    },
+    "standard_gen_hard": {
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent",
+      "difficulty": "hard",
+      "temperature": 0.0,
+      "max_output_tokens": 4096,
+      "thinking_config": {
+        "thinkingBudget": 1024
+      },
+      "response_mime_type": "application/json",
+      "max_illegal_retries": 3,
+      "instructions": "Play as strongly as possible. Calculate opponent replies, endgame parity, and tactical threats carefully.",
+      "response_format": "{\"move\": \"<legal_move>\", \"confidence\": 0.0_to_1.0}"
+    },
+    "chess_max_ply": 120
+  },
+  "win_reasons": {
+    "othello": {
+      "board_full": 25,
+      "double_pass": 2,
+      "wipeout": 2,
+      "draw_board_full": 1
+    },
+    "chess": {
+      "checkmate": 24,
+      "max_ply_material_advantage": 5,
+      "max_ply_draw": 1
+    }
+  },
+  "matrices": {
+    "othello": {
+      "gemini-decision-2": {
+        "gemini-decision-2": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        }
+      },
+      "gemini-decision-1": {
+        "gemini-decision-2": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        }
+      },
+      "gemini-3.8-flash": {
+        "gemini-decision-2": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 1,
+          "l": 0,
+          "d": 1
+        },
+        "gemini-4-neon": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        }
+      },
+      "gemini-4-hydrogen": {
+        "gemini-decision-2": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        }
+      },
+      "gemini-4-helium": {
+        "gemini-decision-2": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 0,
+          "l": 1,
+          "d": 1
+        },
+        "gemini-4-hydrogen": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        }
+      },
+      "gemini-4-neon": {
+        "gemini-decision-2": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        }
+      }
+    },
+    "chess": {
+      "gemini-decision-2": {
+        "gemini-decision-2": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        }
+      },
+      "gemini-decision-1": {
+        "gemini-decision-2": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        }
+      },
+      "gemini-3.8-flash": {
+        "gemini-decision-2": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        }
+      },
+      "gemini-4-hydrogen": {
+        "gemini-decision-2": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 0,
+          "l": 2,
+          "d": 0
+        }
+      },
+      "gemini-4-helium": {
+        "gemini-decision-2": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-neon": {
+          "w": 1,
+          "l": 0,
+          "d": 1
+        }
+      },
+      "gemini-4-neon": {
+        "gemini-decision-2": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-decision-1": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-3.8-flash": {
+          "w": 1,
+          "l": 1,
+          "d": 0
+        },
+        "gemini-4-hydrogen": {
+          "w": 2,
+          "l": 0,
+          "d": 0
+        },
+        "gemini-4-helium": {
+          "w": 0,
+          "l": 1,
+          "d": 1
+        },
+        "gemini-4-neon": {
+          "w": 0,
+          "l": 0,
+          "d": 0
+        }
+      }
+    }
+  },
+  "by_game_model": {
+    "othello": {
+      "gemini-decision-2": {
+        "wins": 2,
+        "losses": 8,
+        "draws": 0,
+        "games": 10,
+        "score_rate": 0.2,
+        "total_moves": 286,
+        "api_moves": 242,
+        "mean_latency_ms": 478.41,
+        "median_latency_ms": 468.03,
+        "p95_latency_ms": 580.94,
+        "iqr_latency_ms": 84.46,
+        "input_tokens": 1878189,
+        "output_tokens": 0,
+        "total_tokens": 1878189,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 0.187819,
+        "total_cost_jpy": 30.1,
+        "mean_cost_per_move_usd": 0.000776,
+        "normalized_game_time_s": 14.35,
+        "normalized_game_cost_usd": 0.023283,
+        "normalized_game_cost_jpy": 3.73
+      },
+      "gemini-decision-1": {
+        "wins": 2,
+        "losses": 8,
+        "draws": 0,
+        "games": 10,
+        "score_rate": 0.2,
+        "total_moves": 285,
+        "api_moves": 248,
+        "mean_latency_ms": 718.07,
+        "median_latency_ms": 717.18,
+        "p95_latency_ms": 850.26,
+        "iqr_latency_ms": 109.02,
+        "input_tokens": 1814590,
+        "output_tokens": 0,
+        "total_tokens": 1814590,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 0.181459,
+        "total_cost_jpy": 29.0,
+        "mean_cost_per_move_usd": 0.000732,
+        "normalized_game_time_s": 21.54,
+        "normalized_game_cost_usd": 0.021951,
+        "normalized_game_cost_jpy": 3.51
+      },
+      "gemini-3.8-flash": {
+        "wins": 5,
+        "losses": 4,
+        "draws": 1,
+        "games": 10,
+        "score_rate": 0.55,
+        "total_moves": 303,
+        "api_moves": 297,
+        "mean_latency_ms": 7435.5,
+        "median_latency_ms": 7004.13,
+        "p95_latency_ms": 12335.91,
+        "iqr_latency_ms": 3554.84,
+        "input_tokens": 62228,
+        "output_tokens": 249515,
+        "total_tokens": 311743,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 0.982352,
+        "total_cost_jpy": 157.2,
+        "mean_cost_per_move_usd": 0.003308,
+        "normalized_game_time_s": 223.07,
+        "normalized_game_cost_usd": 0.099227,
+        "normalized_game_cost_jpy": 15.88
+      },
+      "gemini-4-hydrogen": {
+        "wins": 8,
+        "losses": 2,
+        "draws": 0,
+        "games": 10,
+        "score_rate": 0.8,
+        "total_moves": 307,
+        "api_moves": 290,
+        "mean_latency_ms": 6047.72,
+        "median_latency_ms": 5923.64,
+        "p95_latency_ms": 9684.54,
+        "iqr_latency_ms": 2781.56,
+        "input_tokens": 89558,
+        "output_tokens": 284979,
+        "total_tokens": 374537,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 2.271679,
+        "total_cost_jpy": 363.5,
+        "mean_cost_per_move_usd": 0.007833,
+        "normalized_game_time_s": 181.43,
+        "normalized_game_cost_usd": 0.235001,
+        "normalized_game_cost_jpy": 37.6
+      },
+      "gemini-4-helium": {
+        "wins": 4,
+        "losses": 5,
+        "draws": 1,
+        "games": 10,
+        "score_rate": 0.45,
+        "total_moves": 256,
+        "api_moves": 243,
+        "mean_latency_ms": 4467.2,
+        "median_latency_ms": 4415.82,
+        "p95_latency_ms": 6564.72,
+        "iqr_latency_ms": 1668.03,
+        "input_tokens": 74625,
+        "output_tokens": 206671,
+        "total_tokens": 281296,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 1.66197,
+        "total_cost_jpy": 265.9,
+        "mean_cost_per_move_usd": 0.006839,
+        "normalized_game_time_s": 134.02,
+        "normalized_game_cost_usd": 0.205181,
+        "normalized_game_cost_jpy": 32.83
+      },
+      "gemini-4-neon": {
+        "wins": 8,
+        "losses": 2,
+        "draws": 0,
+        "games": 10,
+        "score_rate": 0.8,
+        "total_moves": 309,
+        "api_moves": 299,
+        "mean_latency_ms": 12829.58,
+        "median_latency_ms": 12650.89,
+        "p95_latency_ms": 20125.21,
+        "iqr_latency_ms": 5237.19,
+        "input_tokens": 91884,
+        "output_tokens": 428699,
+        "total_tokens": 520583,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 6.706137,
+        "total_cost_jpy": 1073.0,
+        "mean_cost_per_move_usd": 0.022429,
+        "normalized_game_time_s": 384.89,
+        "normalized_game_cost_usd": 0.672857,
+        "normalized_game_cost_jpy": 107.66
+      }
+    },
+    "chess": {
+      "gemini-decision-2": {
+        "wins": 2,
+        "losses": 8,
+        "draws": 0,
+        "games": 10,
+        "score_rate": 0.2,
+        "total_moves": 284,
+        "api_moves": 272,
+        "mean_latency_ms": 579.34,
+        "median_latency_ms": 572.39,
+        "p95_latency_ms": 704.34,
+        "iqr_latency_ms": 74.06,
+        "input_tokens": 2649660,
+        "output_tokens": 0,
+        "total_tokens": 2649660,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 0.264966,
+        "total_cost_jpy": 42.4,
+        "mean_cost_per_move_usd": 0.000974,
+        "normalized_game_time_s": 23.17,
+        "normalized_game_cost_usd": 0.038966,
+        "normalized_game_cost_jpy": 6.23
+      },
+      "gemini-decision-1": {
+        "wins": 1,
+        "losses": 9,
+        "draws": 0,
+        "games": 10,
+        "score_rate": 0.1,
+        "total_moves": 229,
+        "api_moves": 213,
+        "mean_latency_ms": 823.52,
+        "median_latency_ms": 821.18,
+        "p95_latency_ms": 940.81,
+        "iqr_latency_ms": 80.71,
+        "input_tokens": 1840601,
+        "output_tokens": 0,
+        "total_tokens": 1840601,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 0.18406,
+        "total_cost_jpy": 29.4,
+        "mean_cost_per_move_usd": 0.000864,
+        "normalized_game_time_s": 32.94,
+        "normalized_game_cost_usd": 0.034565,
+        "normalized_game_cost_jpy": 5.53
+      },
+      "gemini-3.8-flash": {
+        "wins": 7,
+        "losses": 3,
+        "draws": 0,
+        "games": 10,
+        "score_rate": 0.7,
+        "total_moves": 450,
+        "api_moves": 449,
+        "mean_latency_ms": 4944.94,
+        "median_latency_ms": 4284.98,
+        "p95_latency_ms": 10046.85,
+        "iqr_latency_ms": 2825.3,
+        "input_tokens": 172316,
+        "output_tokens": 210264,
+        "total_tokens": 382580,
+        "retries": 1,
+        "illegal_attempts": 1,
+        "fallbacks": 0,
+        "total_cost_usd": 0.917727,
+        "total_cost_jpy": 146.8,
+        "mean_cost_per_move_usd": 0.002044,
+        "normalized_game_time_s": 197.8,
+        "normalized_game_cost_usd": 0.081757,
+        "normalized_game_cost_jpy": 13.08
+      },
+      "gemini-4-hydrogen": {
+        "wins": 3,
+        "losses": 7,
+        "draws": 0,
+        "games": 10,
+        "score_rate": 0.3,
+        "total_moves": 441,
+        "api_moves": 436,
+        "mean_latency_ms": 4930.53,
+        "median_latency_ms": 4841.35,
+        "p95_latency_ms": 8810.86,
+        "iqr_latency_ms": 3026.18,
+        "input_tokens": 205241,
+        "output_tokens": 337544,
+        "total_tokens": 542785,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 2.839441,
+        "total_cost_jpy": 454.3,
+        "mean_cost_per_move_usd": 0.006512,
+        "normalized_game_time_s": 197.22,
+        "normalized_game_cost_usd": 0.260499,
+        "normalized_game_cost_jpy": 41.68
+      },
+      "gemini-4-helium": {
+        "wins": 9,
+        "losses": 0,
+        "draws": 1,
+        "games": 10,
+        "score_rate": 0.95,
+        "total_moves": 409,
+        "api_moves": 404,
+        "mean_latency_ms": 3744.55,
+        "median_latency_ms": 3374.22,
+        "p95_latency_ms": 6465.5,
+        "iqr_latency_ms": 2105.14,
+        "input_tokens": 203937,
+        "output_tokens": 270549,
+        "total_tokens": 474486,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 2.335023,
+        "total_cost_jpy": 373.6,
+        "mean_cost_per_move_usd": 0.00578,
+        "normalized_game_time_s": 149.78,
+        "normalized_game_cost_usd": 0.23119,
+        "normalized_game_cost_jpy": 36.99
+      },
+      "gemini-4-neon": {
+        "wins": 7,
+        "losses": 2,
+        "draws": 1,
+        "games": 10,
+        "score_rate": 0.75,
+        "total_moves": 429,
+        "api_moves": 426,
+        "mean_latency_ms": 8195.18,
+        "median_latency_ms": 7767.88,
+        "p95_latency_ms": 15141.67,
+        "iqr_latency_ms": 4890.81,
+        "input_tokens": 206151,
+        "output_tokens": 324318,
+        "total_tokens": 530469,
+        "retries": 0,
+        "illegal_attempts": 0,
+        "fallbacks": 0,
+        "total_cost_usd": 5.483223,
+        "total_cost_jpy": 877.3,
+        "mean_cost_per_move_usd": 0.012871,
+        "normalized_game_time_s": 327.81,
+        "normalized_game_cost_usd": 0.514857,
+        "normalized_game_cost_jpy": 82.38
+      }
+    }
+  },
+  "games": [
+    {
+      "match_id": "opt1_oth_d2_vs_d1_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-2(black)",
+      "p2": "gemini-decision-1(white)",
+      "winner": "black",
+      "winner_model": "gemini-decision-2",
+      "win_reason": "board_full",
+      "total_moves": 62,
+      "final_counts": {
+        "black": 42,
+        "white": 22,
+        "empty": 0
+      },
+      "duration_ms": 33970.18,
+      "cost_usd": 0.052156
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_d1_ba",
+      "game_type": "othello",
+      "p1": "gemini-decision-1(black)",
+      "p2": "gemini-decision-2(white)",
+      "winner": "black",
+      "winner_model": "gemini-decision-1",
+      "win_reason": "board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 40,
+        "white": 24,
+        "empty": 0
+      },
+      "duration_ms": 36083.86,
+      "cost_usd": 0.046917
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_f38_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-2(black)",
+      "p2": "gemini-3.8-flash(white)",
+      "winner": "white",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 15,
+        "white": 49,
+        "empty": 0
+      },
+      "duration_ms": 202641.25,
+      "cost_usd": 0.103034
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_f38_ba",
+      "game_type": "othello",
+      "p1": "gemini-3.8-flash(black)",
+      "p2": "gemini-decision-2(white)",
+      "winner": "black",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "board_full",
+      "total_moves": 63,
+      "final_counts": {
+        "black": 48,
+        "white": 16,
+        "empty": 0
+      },
+      "duration_ms": 231685.61,
+      "cost_usd": 0.115199
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_h4_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-2(black)",
+      "p2": "gemini-4-hydrogen(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "board_full",
+      "total_moves": 63,
+      "final_counts": {
+        "black": 18,
+        "white": 46,
+        "empty": 0
+      },
+      "duration_ms": 181624.25,
+      "cost_usd": 0.233214
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_h4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-hydrogen(black)",
+      "p2": "gemini-decision-2(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "double_pass",
+      "total_moves": 63,
+      "final_counts": {
+        "black": 61,
+        "white": 2,
+        "empty": 1
+      },
+      "duration_ms": 206377.3,
+      "cost_usd": 0.233201
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_he4_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-2(black)",
+      "p2": "gemini-4-helium(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "board_full",
+      "total_moves": 61,
+      "final_counts": {
+        "black": 16,
+        "white": 48,
+        "empty": 0
+      },
+      "duration_ms": 136515.18,
+      "cost_usd": 0.214912
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_he4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-helium(black)",
+      "p2": "gemini-decision-2(white)",
+      "winner": "white",
+      "winner_model": "gemini-decision-2",
+      "win_reason": "wipeout",
+      "total_moves": 12,
+      "final_counts": {
+        "black": 0,
+        "white": 16,
+        "empty": 48
+      },
+      "duration_ms": 20972.0,
+      "cost_usd": 0.031106
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_ne4_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-2(black)",
+      "p2": "gemini-4-neon(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "board_full",
+      "total_moves": 67,
+      "final_counts": {
+        "black": 18,
+        "white": 46,
+        "empty": 0
+      },
+      "duration_ms": 367664.29,
+      "cost_usd": 0.623203
+    },
+    {
+      "match_id": "opt1_oth_d2_vs_ne4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-neon(black)",
+      "p2": "gemini-decision-2(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "board_full",
+      "total_moves": 61,
+      "final_counts": {
+        "black": 48,
+        "white": 16,
+        "empty": 0
+      },
+      "duration_ms": 388788.72,
+      "cost_usd": 0.642283
+    },
+    {
+      "match_id": "opt1_oth_d1_vs_f38_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-1(black)",
+      "p2": "gemini-3.8-flash(white)",
+      "winner": "white",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "board_full",
+      "total_moves": 61,
+      "final_counts": {
+        "black": 26,
+        "white": 38,
+        "empty": 0
+      },
+      "duration_ms": 249553.42,
+      "cost_usd": 0.122593
+    },
+    {
+      "match_id": "opt1_oth_d1_vs_f38_ba",
+      "game_type": "othello",
+      "p1": "gemini-3.8-flash(black)",
+      "p2": "gemini-decision-1(white)",
+      "winner": "black",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "board_full",
+      "total_moves": 61,
+      "final_counts": {
+        "black": 42,
+        "white": 22,
+        "empty": 0
+      },
+      "duration_ms": 236502.05,
+      "cost_usd": 0.111181
+    },
+    {
+      "match_id": "opt1_oth_d1_vs_h4_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-1(black)",
+      "p2": "gemini-4-hydrogen(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "board_full",
+      "total_moves": 62,
+      "final_counts": {
+        "black": 5,
+        "white": 59,
+        "empty": 0
+      },
+      "duration_ms": 181088.89,
+      "cost_usd": 0.218704
+    },
+    {
+      "match_id": "opt1_oth_d1_vs_h4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-hydrogen(black)",
+      "p2": "gemini-decision-1(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "board_full",
+      "total_moves": 61,
+      "final_counts": {
+        "black": 48,
+        "white": 16,
+        "empty": 0
+      },
+      "duration_ms": 185681.15,
+      "cost_usd": 0.239991
+    },
+    {
+      "match_id": "opt1_oth_d1_vs_he4_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-1(black)",
+      "p2": "gemini-4-helium(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "board_full",
+      "total_moves": 62,
+      "final_counts": {
+        "black": 16,
+        "white": 48,
+        "empty": 0
+      },
+      "duration_ms": 167706.66,
+      "cost_usd": 0.19901
+    },
+    {
+      "match_id": "opt1_oth_d1_vs_he4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-helium(black)",
+      "p2": "gemini-decision-1(white)",
+      "winner": "white",
+      "winner_model": "gemini-decision-1",
+      "win_reason": "wipeout",
+      "total_moves": 16,
+      "final_counts": {
+        "black": 0,
+        "white": 20,
+        "empty": 44
+      },
+      "duration_ms": 38587.7,
+      "cost_usd": 0.059813
+    },
+    {
+      "match_id": "opt1_oth_d1_vs_ne4_ab",
+      "game_type": "othello",
+      "p1": "gemini-decision-1(black)",
+      "p2": "gemini-4-neon(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "board_full",
+      "total_moves": 62,
+      "final_counts": {
+        "black": 12,
+        "white": 52,
+        "empty": 0
+      },
+      "duration_ms": 388378.63,
+      "cost_usd": 0.673657
+    },
+    {
+      "match_id": "opt1_oth_d1_vs_ne4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-neon(black)",
+      "p2": "gemini-decision-1(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "board_full",
+      "total_moves": 65,
+      "final_counts": {
+        "black": 46,
+        "white": 18,
+        "empty": 0
+      },
+      "duration_ms": 462019.84,
+      "cost_usd": 0.787265
+    },
+    {
+      "match_id": "opt1_oth_f38_vs_h4_ab",
+      "game_type": "othello",
+      "p1": "gemini-3.8-flash(black)",
+      "p2": "gemini-4-hydrogen(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 30,
+        "white": 34,
+        "empty": 0
+      },
+      "duration_ms": 416632.62,
+      "cost_usd": 0.344932
+    },
+    {
+      "match_id": "opt1_oth_f38_vs_h4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-hydrogen(black)",
+      "p2": "gemini-3.8-flash(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "board_full",
+      "total_moves": 61,
+      "final_counts": {
+        "black": 34,
+        "white": 30,
+        "empty": 0
+      },
+      "duration_ms": 399460.7,
+      "cost_usd": 0.337186
+    },
+    {
+      "match_id": "opt1_oth_f38_vs_he4_ab",
+      "game_type": "othello",
+      "p1": "gemini-3.8-flash(black)",
+      "p2": "gemini-4-helium(white)",
+      "winner": "draw",
+      "winner_model": "draw",
+      "win_reason": "draw_board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 32,
+        "white": 32,
+        "empty": 0
+      },
+      "duration_ms": 334865.25,
+      "cost_usd": 0.303564
+    },
+    {
+      "match_id": "opt1_oth_f38_vs_he4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-helium(black)",
+      "p2": "gemini-3.8-flash(white)",
+      "winner": "white",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "board_full",
+      "total_moves": 61,
+      "final_counts": {
+        "black": 13,
+        "white": 51,
+        "empty": 0
+      },
+      "duration_ms": 335029.33,
+      "cost_usd": 0.278982
+    },
+    {
+      "match_id": "opt1_oth_f38_vs_ne4_ab",
+      "game_type": "othello",
+      "p1": "gemini-3.8-flash(black)",
+      "p2": "gemini-4-neon(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 28,
+        "white": 36,
+        "empty": 0
+      },
+      "duration_ms": 646898.57,
+      "cost_usd": 0.832585
+    },
+    {
+      "match_id": "opt1_oth_f38_vs_ne4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-neon(black)",
+      "p2": "gemini-3.8-flash(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 44,
+        "white": 20,
+        "empty": 0
+      },
+      "duration_ms": 612803.25,
+      "cost_usd": 0.789352
+    },
+    {
+      "match_id": "opt1_oth_h4_vs_he4_ab",
+      "game_type": "othello",
+      "p1": "gemini-4-hydrogen(black)",
+      "p2": "gemini-4-helium(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 30,
+        "white": 34,
+        "empty": 0
+      },
+      "duration_ms": 336802.42,
+      "cost_usd": 0.491524
+    },
+    {
+      "match_id": "opt1_oth_h4_vs_he4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-helium(black)",
+      "p2": "gemini-4-hydrogen(white)",
+      "winner": "white",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 8,
+        "white": 56,
+        "empty": 0
+      },
+      "duration_ms": 314076.04,
+      "cost_usd": 0.455073
+    },
+    {
+      "match_id": "opt1_oth_h4_vs_ne4_ab",
+      "game_type": "othello",
+      "p1": "gemini-4-hydrogen(black)",
+      "p2": "gemini-4-neon(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "double_pass",
+      "total_moves": 59,
+      "final_counts": {
+        "black": 47,
+        "white": 16,
+        "empty": 1
+      },
+      "duration_ms": 517547.44,
+      "cost_usd": 0.829329
+    },
+    {
+      "match_id": "opt1_oth_h4_vs_ne4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-neon(black)",
+      "p2": "gemini-4-hydrogen(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "board_full",
+      "total_moves": 62,
+      "final_counts": {
+        "black": 52,
+        "white": 12,
+        "empty": 0
+      },
+      "duration_ms": 572372.13,
+      "cost_usd": 0.957684
+    },
+    {
+      "match_id": "opt1_oth_he4_vs_ne4_ab",
+      "game_type": "othello",
+      "p1": "gemini-4-helium(black)",
+      "p2": "gemini-4-neon(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "board_full",
+      "total_moves": 60,
+      "final_counts": {
+        "black": 33,
+        "white": 31,
+        "empty": 0
+      },
+      "duration_ms": 487059.34,
+      "cost_usd": 0.82962
+    },
+    {
+      "match_id": "opt1_oth_he4_vs_ne4_ba",
+      "game_type": "othello",
+      "p1": "gemini-4-neon(black)",
+      "p2": "gemini-4-helium(white)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "board_full",
+      "total_moves": 61,
+      "final_counts": {
+        "black": 41,
+        "white": 23,
+        "empty": 0
+      },
+      "duration_ms": 489278.73,
+      "cost_usd": 0.834146
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_d1_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-2(white)",
+      "p2": "gemini-decision-1(black)",
+      "winner": "black",
+      "winner_model": "gemini-decision-1",
+      "win_reason": "checkmate",
+      "total_moves": 42,
+      "final_counts": {
+        "white_material": 30,
+        "black_material": 33,
+        "white_pieces": 11,
+        "black_pieces": 12
+      },
+      "duration_ms": 30535.51,
+      "cost_usd": 0.040557
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_d1_ba",
+      "game_type": "chess",
+      "p1": "gemini-decision-1(white)",
+      "p2": "gemini-decision-2(black)",
+      "winner": "black",
+      "winner_model": "gemini-decision-2",
+      "win_reason": "checkmate",
+      "total_moves": 44,
+      "final_counts": {
+        "white_material": 22,
+        "black_material": 34,
+        "white_pieces": 9,
+        "black_pieces": 13
+      },
+      "duration_ms": 30078.77,
+      "cost_usd": 0.04041
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_f38_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-2(white)",
+      "p2": "gemini-3.8-flash(black)",
+      "winner": "black",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "checkmate",
+      "total_moves": 84,
+      "final_counts": {
+        "white_material": 17,
+        "black_material": 19,
+        "white_pieces": 6,
+        "black_pieces": 8
+      },
+      "duration_ms": 268930.34,
+      "cost_usd": 0.13775
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_f38_ba",
+      "game_type": "chess",
+      "p1": "gemini-3.8-flash(white)",
+      "p2": "gemini-decision-2(black)",
+      "winner": "white",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "checkmate",
+      "total_moves": 41,
+      "final_counts": {
+        "white_material": 27,
+        "black_material": 22,
+        "white_pieces": 10,
+        "black_pieces": 9
+      },
+      "duration_ms": 112201.91,
+      "cost_usd": 0.062327
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_h4_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-2(white)",
+      "p2": "gemini-4-hydrogen(black)",
+      "winner": "white",
+      "winner_model": "gemini-decision-2",
+      "win_reason": "checkmate",
+      "total_moves": 93,
+      "final_counts": {
+        "white_material": 19,
+        "black_material": 13,
+        "white_pieces": 8,
+        "black_pieces": 6
+      },
+      "duration_ms": 289073.28,
+      "cost_usd": 0.397553
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_h4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-hydrogen(white)",
+      "p2": "gemini-decision-2(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "checkmate",
+      "total_moves": 73,
+      "final_counts": {
+        "white_material": 21,
+        "black_material": 6,
+        "white_pieces": 6,
+        "black_pieces": 3
+      },
+      "duration_ms": 191316.35,
+      "cost_usd": 0.256737
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_he4_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-2(white)",
+      "p2": "gemini-4-helium(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "checkmate",
+      "total_moves": 62,
+      "final_counts": {
+        "white_material": 8,
+        "black_material": 21,
+        "white_pieces": 3,
+        "black_pieces": 10
+      },
+      "duration_ms": 118115.73,
+      "cost_usd": 0.190569
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_he4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-helium(white)",
+      "p2": "gemini-decision-2(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "checkmate",
+      "total_moves": 49,
+      "final_counts": {
+        "white_material": 18,
+        "black_material": 14,
+        "white_pieces": 9,
+        "black_pieces": 7
+      },
+      "duration_ms": 109885.56,
+      "cost_usd": 0.158559
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_ne4_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-2(white)",
+      "p2": "gemini-4-neon(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "checkmate",
+      "total_moves": 60,
+      "final_counts": {
+        "white_material": 15,
+        "black_material": 29,
+        "white_pieces": 8,
+        "black_pieces": 12
+      },
+      "duration_ms": 241970.66,
+      "cost_usd": 0.382288
+    },
+    {
+      "match_id": "opt1_chs_d2_vs_ne4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-neon(white)",
+      "p2": "gemini-decision-2(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "checkmate",
+      "total_moves": 23,
+      "final_counts": {
+        "white_material": 29,
+        "black_material": 34,
+        "white_pieces": 12,
+        "black_pieces": 13
+      },
+      "duration_ms": 75413.98,
+      "cost_usd": 0.108926
+    },
+    {
+      "match_id": "opt1_chs_d1_vs_f38_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-1(white)",
+      "p2": "gemini-3.8-flash(black)",
+      "winner": "black",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "checkmate",
+      "total_moves": 62,
+      "final_counts": {
+        "white_material": 14,
+        "black_material": 20,
+        "white_pieces": 7,
+        "black_pieces": 9
+      },
+      "duration_ms": 160142.92,
+      "cost_usd": 0.081229
+    },
+    {
+      "match_id": "opt1_chs_d1_vs_f38_ba",
+      "game_type": "chess",
+      "p1": "gemini-3.8-flash(white)",
+      "p2": "gemini-decision-1(black)",
+      "winner": "white",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "checkmate",
+      "total_moves": 29,
+      "final_counts": {
+        "white_material": 37,
+        "black_material": 26,
+        "white_pieces": 14,
+        "black_pieces": 11
+      },
+      "duration_ms": 82729.6,
+      "cost_usd": 0.043197
+    },
+    {
+      "match_id": "opt1_chs_d1_vs_h4_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-1(white)",
+      "p2": "gemini-4-hydrogen(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "checkmate",
+      "total_moves": 52,
+      "final_counts": {
+        "white_material": 14,
+        "black_material": 28,
+        "white_pieces": 7,
+        "black_pieces": 11
+      },
+      "duration_ms": 123946.32,
+      "cost_usd": 0.154792
+    },
+    {
+      "match_id": "opt1_chs_d1_vs_h4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-hydrogen(white)",
+      "p2": "gemini-decision-1(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-hydrogen",
+      "win_reason": "checkmate",
+      "total_moves": 39,
+      "final_counts": {
+        "white_material": 37,
+        "black_material": 16,
+        "white_pieces": 14,
+        "black_pieces": 9
+      },
+      "duration_ms": 118483.73,
+      "cost_usd": 0.156276
+    },
+    {
+      "match_id": "opt1_chs_d1_vs_he4_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-1(white)",
+      "p2": "gemini-4-helium(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "checkmate",
+      "total_moves": 62,
+      "final_counts": {
+        "white_material": 4,
+        "black_material": 28,
+        "white_pieces": 5,
+        "black_pieces": 11
+      },
+      "duration_ms": 134061.21,
+      "cost_usd": 0.174593
+    },
+    {
+      "match_id": "opt1_chs_d1_vs_he4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-helium(white)",
+      "p2": "gemini-decision-1(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "checkmate",
+      "total_moves": 41,
+      "final_counts": {
+        "white_material": 37,
+        "black_material": 12,
+        "white_pieces": 14,
+        "black_pieces": 7
+      },
+      "duration_ms": 83714.57,
+      "cost_usd": 0.131731
+    },
+    {
+      "match_id": "opt1_chs_d1_vs_ne4_ab",
+      "game_type": "chess",
+      "p1": "gemini-decision-1(white)",
+      "p2": "gemini-4-neon(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "checkmate",
+      "total_moves": 58,
+      "final_counts": {
+        "white_material": 13,
+        "black_material": 25,
+        "white_pieces": 6,
+        "black_pieces": 10
+      },
+      "duration_ms": 207457.36,
+      "cost_usd": 0.30334
+    },
+    {
+      "match_id": "opt1_chs_d1_vs_ne4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-neon(white)",
+      "p2": "gemini-decision-1(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "checkmate",
+      "total_moves": 33,
+      "final_counts": {
+        "white_material": 34,
+        "black_material": 31,
+        "white_pieces": 13,
+        "black_pieces": 12
+      },
+      "duration_ms": 167702.07,
+      "cost_usd": 0.241462
+    },
+    {
+      "match_id": "opt1_chs_f38_vs_h4_ab",
+      "game_type": "chess",
+      "p1": "gemini-3.8-flash(white)",
+      "p2": "gemini-4-hydrogen(black)",
+      "winner": "white",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "max_ply_material_advantage",
+      "total_moves": 120,
+      "final_counts": {
+        "white_material": 6,
+        "black_material": 5,
+        "white_pieces": 3,
+        "black_pieces": 2
+      },
+      "duration_ms": 584836.33,
+      "cost_usd": 0.516655
+    },
+    {
+      "match_id": "opt1_chs_f38_vs_h4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-hydrogen(white)",
+      "p2": "gemini-3.8-flash(black)",
+      "winner": "black",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "checkmate",
+      "total_moves": 108,
+      "final_counts": {
+        "white_material": 2,
+        "black_material": 14,
+        "white_pieces": 3,
+        "black_pieces": 3
+      },
+      "duration_ms": 500091.15,
+      "cost_usd": 0.419931
+    },
+    {
+      "match_id": "opt1_chs_f38_vs_he4_ab",
+      "game_type": "chess",
+      "p1": "gemini-3.8-flash(white)",
+      "p2": "gemini-4-helium(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "checkmate",
+      "total_moves": 94,
+      "final_counts": {
+        "white_material": 2,
+        "black_material": 21,
+        "white_pieces": 3,
+        "black_pieces": 6
+      },
+      "duration_ms": 372724.66,
+      "cost_usd": 0.340421
+    },
+    {
+      "match_id": "opt1_chs_f38_vs_he4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-helium(white)",
+      "p2": "gemini-3.8-flash(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "max_ply_material_advantage",
+      "total_moves": 120,
+      "final_counts": {
+        "white_material": 2,
+        "black_material": 0,
+        "white_pieces": 3,
+        "black_pieces": 1
+      },
+      "duration_ms": 463859.82,
+      "cost_usd": 0.412599
+    },
+    {
+      "match_id": "opt1_chs_f38_vs_ne4_ab",
+      "game_type": "chess",
+      "p1": "gemini-3.8-flash(white)",
+      "p2": "gemini-4-neon(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "max_ply_material_advantage",
+      "total_moves": 120,
+      "final_counts": {
+        "white_material": 5,
+        "black_material": 10,
+        "white_pieces": 2,
+        "black_pieces": 5
+      },
+      "duration_ms": 800534.51,
+      "cost_usd": 0.854578
+    },
+    {
+      "match_id": "opt1_chs_f38_vs_ne4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-neon(white)",
+      "p2": "gemini-3.8-flash(black)",
+      "winner": "black",
+      "winner_model": "gemini-3.8-flash",
+      "win_reason": "max_ply_material_advantage",
+      "total_moves": 120,
+      "final_counts": {
+        "white_material": 5,
+        "black_material": 6,
+        "white_pieces": 2,
+        "black_pieces": 3
+      },
+      "duration_ms": 806361.69,
+      "cost_usd": 0.908302
+    },
+    {
+      "match_id": "opt1_chs_h4_vs_he4_ab",
+      "game_type": "chess",
+      "p1": "gemini-4-hydrogen(white)",
+      "p2": "gemini-4-helium(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "checkmate",
+      "total_moves": 74,
+      "final_counts": {
+        "white_material": 16,
+        "black_material": 29,
+        "white_pieces": 7,
+        "black_pieces": 10
+      },
+      "duration_ms": 331247.85,
+      "cost_usd": 0.471462
+    },
+    {
+      "match_id": "opt1_chs_h4_vs_he4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-helium(white)",
+      "p2": "gemini-4-hydrogen(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "checkmate",
+      "total_moves": 97,
+      "final_counts": {
+        "white_material": 20,
+        "black_material": 7,
+        "white_pieces": 9,
+        "black_pieces": 4
+      },
+      "duration_ms": 431081.33,
+      "cost_usd": 0.592428
+    },
+    {
+      "match_id": "opt1_chs_h4_vs_ne4_ab",
+      "game_type": "chess",
+      "p1": "gemini-4-hydrogen(white)",
+      "p2": "gemini-4-neon(black)",
+      "winner": "black",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "max_ply_material_advantage",
+      "total_moves": 120,
+      "final_counts": {
+        "white_material": 2,
+        "black_material": 3,
+        "white_pieces": 3,
+        "black_pieces": 4
+      },
+      "duration_ms": 815004.35,
+      "cost_usd": 1.222129
+    },
+    {
+      "match_id": "opt1_chs_h4_vs_ne4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-neon(white)",
+      "p2": "gemini-4-hydrogen(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-neon",
+      "win_reason": "checkmate",
+      "total_moves": 107,
+      "final_counts": {
+        "white_material": 21,
+        "black_material": 4,
+        "white_pieces": 6,
+        "black_pieces": 5
+      },
+      "duration_ms": 673574.87,
+      "cost_usd": 0.997146
+    },
+    {
+      "match_id": "opt1_chs_he4_vs_ne4_ab",
+      "game_type": "chess",
+      "p1": "gemini-4-helium(white)",
+      "p2": "gemini-4-neon(black)",
+      "winner": "white",
+      "winner_model": "gemini-4-helium",
+      "win_reason": "checkmate",
+      "total_moves": 95,
+      "final_counts": {
+        "white_material": 22,
+        "black_material": 3,
+        "white_pieces": 5,
+        "black_pieces": 4
+      },
+      "duration_ms": 544259.58,
+      "cost_usd": 0.877733
+    },
+    {
+      "match_id": "opt1_chs_he4_vs_ne4_ba",
+      "game_type": "chess",
+      "p1": "gemini-4-neon(white)",
+      "p2": "gemini-4-helium(black)",
+      "winner": "draw",
+      "winner_model": "draw",
+      "win_reason": "max_ply_draw",
+      "total_moves": 120,
+      "final_counts": {
+        "white_material": 6,
+        "black_material": 6,
+        "white_pieces": 3,
+        "black_pieces": 5
+      },
+      "duration_ms": 841441.24,
+      "cost_usd": 1.348761
+    }
+  ]
+}
